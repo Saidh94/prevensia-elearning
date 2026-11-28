@@ -26,9 +26,6 @@ const categoryOptions = [
   { value: "atex_n0",           label: "ATEX Niveau 0 — Sensibilisation" },
   { value: "atex_n1",           label: "ATEX Niveau 1 — Intervenant" },
   { value: "atex_n2",           label: "ATEX Niveau 2 — Référent / Encadrant" },
-  { value: "ssiap1_initial",    label: "SSIAP 1 — Initial" },
-  { value: "ssiap1_recyclage",  label: "SSIAP 1 — Recyclage" },
-  { value: "sst",               label: "SST — Sauveteur Secouriste du Travail" },
   { value: "cssi",              label: "Coordination SSI — 7 jours en salle" },
   { value: "other",             label: "Autre" },
 ] as const;

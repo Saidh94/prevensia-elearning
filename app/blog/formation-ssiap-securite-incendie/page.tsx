@@ -33,7 +33,7 @@ const faqItems = [
   {
     question: "Le SSIAP est-il finançable via un dispositif de formation ?",
     answer:
-      "Oui, les formations SSIAP peuvent être financées via différents dispositifs : OPCO (pour les salariés en entreprise), FNE-Formation, Pôle Emploi pour les demandeurs d'emploi. L'éligibilité CPF via Mon Compte Formation dépend du référencement spécifique de l'organisme — renseignez-vous directement auprès de PREVENSIA FORMATION pour connaître les financements disponibles pour votre situation.",
+      "Oui, les formations SSIAP peuvent être financées via différents dispositifs : OPCO (pour les salariés en entreprise), FNE-Formation, Pôle Emploi pour les demandeurs d'emploi. L'éligibilité CPF dépend du référencement de l'organisme sur Mon Compte Formation — renseignez-vous directement auprès de l'organisme agréé SSIAP de votre choix et de votre OPCO de branche.",
   },
   {
     question: "Peut-on passer le SSIAP 1 sans expérience dans la sécurité ?",
@@ -193,7 +193,7 @@ export default function ArticleFormationSSIAPPage() {
           <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
             <p className="text-sm font-semibold text-slate-700">ℹ PREVENSIA FORMATION et le SSIAP</p>
             <p className="mt-2 text-sm text-slate-600 leading-7">
-              Le recyclage réglementaire SSIAP relève exclusivement d&apos;un organisme agréé par le préfet. PREVENSIA FORMATION propose uniquement un <strong>module de préparation et de révision théorique</strong> intégré à ses formations sécurité incendie (SSI, Sprinkler, Extincteurs, EPI, Évacuation) — sans valeur de certification SSIAP réglementaire. Pour le SSIAP réglementaire, rapprochez-vous d&apos;un organisme agréé préfectoral.
+              Le recyclage réglementaire SSIAP relève exclusivement d&apos;un organisme agréé par le préfet. PREVENSIA FORMATION est spécialisé dans l&apos;<strong>exploitation des SSI et Sprinkler</strong> (formations techniques pour les exploitants d&apos;ERP) et dans les formations réglementaires en habilitation électrique et ATEX — pas dans le SSIAP réglementaire. Pour une formation ou un recyclage SSIAP, rapprochez-vous d&apos;un organisme agréé préfectoral.
             </p>
           </div>
         </section>

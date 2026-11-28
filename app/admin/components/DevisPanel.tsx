@@ -19,23 +19,16 @@ const FORMATIONS: Formation[] = [
   { id: "b1b2brbc",      label: "B1 / B2 / BR / BC",                   category: "Habilitation électrique", priceHT: null, priceNote: "Sur devis selon parcours",                  perPerson: false },
   { id: "recyclage-h0b0",label: "Recyclage H0B0",                      category: "Habilitation électrique", priceHT: null, priceNote: "Sur devis",                                 perPerson: false },
   // ATEX
-  { id: "atex-n0",       label: "Formation et Sensibilisation ATEX NIV 0",          category: "ATEX",                    priceHT: 129,  priceNote: "E-learning 2h + entretien 30 min",          perPerson: true  },
-  { id: "atex-n1",       label: "Formation et Sensibilisation ATEX NIV 1 Intervenant", category: "ATEX",                    priceHT: 490,  priceNote: "E-learning + classe virtuelle 4h",          perPerson: true  },
-  { id: "atex-n2",       label: "Formation et Sensibilisation ATEX NIV 2 Encadrant",   category: "ATEX",                    priceHT: null, priceNote: "À partir de 990 € — sur devis (e-learning + journée présentielle)", perPerson: false },
-  // Sécurité incendie
-  { id: "ssiap1-theo",        label: "Préparation théorique SSIAP1",    category: "Sécurité incendie",       priceHT: null, priceNote: "Incluse dans formation sécurité incendie — sans valeur SSIAP réglementaire", perPerson: false },
-  { id: "recyclage-ssiap1-theo",label:"Remise à niveau théorique SSIAP1", category: "Sécurité incendie",    priceHT: null, priceNote: "Sans valeur de recyclage réglementaire — sur devis",                         perPerson: false },
-  { id: "extincteurs",   label: "Manipulation extincteurs",            category: "Sécurité incendie",       priceHT: 149,  priceNote: "0,5 jour",                                  perPerson: true  },
-  { id: "guide-file",    label: "Guide-file / Serre-file",             category: "Sécurité incendie",       priceHT: 150,  priceNote: "0,5 jour",                                  perPerson: true  },
-  { id: "epi",           label: "Équipier de Première Intervention",   category: "Sécurité incendie",       priceHT: 220,  priceNote: "1 jour",                                    perPerson: true  },
+  { id: "atex-n0",       label: "ATEX NIV 0 — Sensibilisation",          category: "ATEX",  priceHT: 129,  priceNote: "E-learning 3h à 4h + entretien 30 min",     perPerson: true  },
+  { id: "atex-n1",       label: "ATEX NIV 1 — Intervenant zone ATEX",    category: "ATEX",  priceHT: 490,  priceNote: "E-learning 5-6h + classe virtuelle 4h",     perPerson: true  },
+  { id: "atex-n2",       label: "ATEX NIV 2 — Encadrant / Chargé trav.", category: "ATEX",  priceHT: null, priceNote: "À partir de 990 € — sur devis",             perPerson: false },
   // SSI / Sprinkler
-  { id: "ssi-1j",        label: "Exploitation SSI (1 jour)",           category: "SSI / Sprinkler",         priceHT: 350,  priceNote: "Inter-entreprises",                         perPerson: true  },
-  { id: "ssi-2j",        label: "SSI avancé (2 jours)",                category: "SSI / Sprinkler",         priceHT: 690,  priceNote: "Inter-entreprises",                         perPerson: true  },
-  { id: "sprinkler-1j",  label: "Exploitation sprinkler (1 jour)",     category: "SSI / Sprinkler",         priceHT: 590,  priceNote: "Inter-entreprises",                         perPerson: true  },
-  { id: "sprinkler-2j",  label: "Sprinkler technique + visite (2j)",   category: "SSI / Sprinkler",         priceHT: 990,  priceNote: "Inter-entreprises",                         perPerson: true  },
-  // SST
-  { id: "sst",           label: "SST initial",                         category: "SST",                     priceHT: 240,  priceNote: "2 jours — inter-entreprises",               perPerson: true  },
-  { id: "mac-sst",       label: "MAC SST (recyclage)",                 category: "SST",                     priceHT: 130,  priceNote: "1 jour — inter-entreprises",                perPerson: true  },
+  { id: "ssi-demi",      label: "Exploitation SSI — Demi-journée (9h–12h)",  category: "SSI / Sprinkler", priceHT: 290,  priceNote: "4–6 pers | 240 €/pers dès 7 pers | Intra IDF 1 200 €",  perPerson: true  },
+  { id: "ssi-jour",      label: "Exploitation SSI — Journée (9h–17h)",        category: "SSI / Sprinkler", priceHT: 490,  priceNote: "4–6 pers | 420 €/pers dès 7 pers | Intra IDF 1 800 €",  perPerson: true  },
+  { id: "sprinkler-1j",  label: "Exploitation Sprinkler — 1 jour",             category: "SSI / Sprinkler", priceHT: 590,  priceNote: "Individuel | 490 € dès 4 pers | Intra IDF 2 200 €",      perPerson: true  },
+  { id: "sprinkler-2j",  label: "Exploitation Sprinkler — 2 jours renforcé",  category: "SSI / Sprinkler", priceHT: 1190, priceNote: "Individuel | 990 € dès 4 pers",                           perPerson: true  },
+  // Coordination SSI
+  { id: "cssi",          label: "Coordination SSI — CSSI (7 jours)",    category: "Coordination SSI", priceHT: 1790, priceNote: "Inter-entreprises — intra sur devis",  perPerson: true  },
 ];
 
 const CATEGORIES = Array.from(new Set(FORMATIONS.map((f) => f.category)));

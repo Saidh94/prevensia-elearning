@@ -2,6 +2,7 @@ import Link from "next/link";
 import CourseJsonLd from "@/components/seo/CourseJsonLd";
 import FaqJsonLd from "@/components/seo/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { BFPrice } from "@/components/site/BFPrice";
 
 export const metadata = {
   title: "Formation Habilitation Électrique H0B0 / H0V — E-learning",
@@ -159,7 +160,7 @@ export default function FormationH0B0Page() {
               href="/inscription"
               className="rounded-xl bg-red-600 px-6 py-3 font-semibold text-white hover:bg-red-700 transition-colors"
             >
-              S&apos;inscrire — dès 190 € HT
+              S&apos;inscrire — dès <BFPrice original={190} unit="€ HT" />
             </Link>
             <Link
               href="/demande-devis?type=h0b0"
@@ -185,7 +186,7 @@ export default function FormationH0B0Page() {
           <div className="grid gap-4 sm:grid-cols-3">
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-slate-500">Inter-entreprise</p>
-              <p className="mt-2 text-3xl font-bold text-slate-900">190 € HT</p>
+              <p className="mt-2 text-3xl font-bold text-slate-900"><BFPrice original={190} unit="€ HT" /></p>
               <p className="mt-1 text-sm text-slate-600">Parcours H0B0 / H0V e-learning + entretien formateur</p>
             </div>
             <div className="rounded-2xl border border-red-200 bg-red-50 p-5">
@@ -301,7 +302,7 @@ export default function FormationH0B0Page() {
               href="/inscription"
               className="rounded-xl bg-red-600 px-8 py-4 font-semibold hover:bg-red-700 transition-colors"
             >
-              S&apos;inscrire maintenant — 190 € HT
+              S&apos;inscrire maintenant — <BFPrice original={190} unit="€ HT" />
             </Link>
             <Link
               href="/demande-devis?type=h0b0"

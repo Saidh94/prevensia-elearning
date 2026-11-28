@@ -6,7 +6,7 @@ import Link from "next/link";
 const SPECIALITES_OPTIONS = [
   "ATEX Niveau 0", "ATEX Niveau 1", "ATEX Niveau 2",
   "Habilitation H0B0", "BS / BE Manœuvre", "B1 / B2 / BR / BC",
-  "SST", "SSIAP1", "Extincteurs", "SSI", "Sprinkler",
+  "SSI", "Sprinkler",
 ];
 
 type Formateur = {

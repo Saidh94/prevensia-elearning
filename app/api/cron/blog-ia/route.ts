@@ -94,7 +94,7 @@ export async function GET(req: Request) {
     }
 
     // Générer l'article avec Claude Sonnet
-    const prompt = `Tu es expert SEO et rédacteur pour PREVENSIA FORMATION (organisme Qualiopi, Paris 11e, formations sécurité).
+    const prompt = `Tu es expert SEO et rédacteur pour PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand — Île-de-France, spécialisé sécurité professionnelle).
 
 Rédige un article de blog SEO de 800-1000 mots sur ce sujet :
 Titre : "${theme.title}"
@@ -112,7 +112,7 @@ Structure requise (en Markdown) :
 Règles :
 - Ton professionnel mais accessible
 - Mentionner les financements OPCO et FNE-Formation disponibles
-- Mentionner la démarche qualité et le sérieux pédagogique de PREVENSIA FORMATION
+- Mentionner le sérieux pédagogique de PREVENSIA FORMATION et la conformité aux référentiels réglementaires
 - Terminer par un CTA : "Demandez un devis sur prevensia-formation.fr"
 - Ne jamais inventer de chiffres, statistiques ou références normatives non vérifiables
 - Seules références autorisées : NF C 18-510 (A1/A2), NF S 61-931, NF S 61-932, Code du travail, directive ATEX 1999/92/CE, règles APSAD
