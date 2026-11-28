@@ -163,6 +163,12 @@ export default function FormationH0B0Page() {
               S&apos;inscrire — dès <BFPrice original={190} unit="€ HT" />
             </Link>
             <Link
+              href="/demo/h0b0"
+              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
+            >
+              Démo e-learning gratuite
+            </Link>
+            <Link
               href="/demande-devis?type=h0b0"
               className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
             >

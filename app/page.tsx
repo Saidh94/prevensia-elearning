@@ -481,7 +481,7 @@ export default function Home() {
                     Inscrire mes salariés →
                   </Link>
                   <Link
-                    href="/elearning"
+                    href="/demo/h0b0"
                     className="mt-3 w-full rounded-2xl border border-slate-200 px-6 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-colors"
                   >
                     Démo e-learning gratuite
