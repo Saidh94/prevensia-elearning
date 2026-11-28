@@ -336,11 +336,8 @@ export default function ArticleFormationSSIAPPage() {
             <Link href="/blog/obligations-securite-incendie-entreprise" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
               Obligations sécurité incendie en entreprise →
             </Link>
-            <Link href="/formation-ssiap1" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
-              Préparation théorique SSIAP1 →
-            </Link>
-            <Link href="/formation-securite-incendie" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
-              Nos formations sécurité incendie →
+            <Link href="/formation-ssi" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
+              Formation Exploitation SSI →
             </Link>
           </div>
         </section>
@@ -349,20 +346,14 @@ export default function ArticleFormationSSIAPPage() {
       {/* CTA */}
       <section className="bg-slate-950 py-12 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl font-bold">Bases SSIAP intégrées aux formations sécurité incendie</h2>
-          <p className="mt-3 text-slate-300">Module de préparation théorique SSIAP1 offert avec nos formations sécurité incendie · Financement OPCO possible</p>
+          <h2 className="text-2xl font-bold">Formation Exploitation SSI & Sprinkler</h2>
+          <p className="mt-3 text-slate-300">Formations réglementaires SSI et Sprinkler pour les exploitants d&apos;ERP · Financement OPCO possible</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link
-              href="/formation-ssiap1"
+              href="/formation-ssi"
               className="rounded-xl bg-red-600 px-6 py-3 font-semibold hover:bg-red-700 transition-colors"
             >
-              Préparer les bases SSIAP1
-            </Link>
-            <Link
-              href="/formation-securite-incendie"
-              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold hover:bg-white/20 transition-colors"
-            >
-              Nos formations sécurité incendie
+              Voir la formation SSI
             </Link>
             <Link
               href="/demande-devis"

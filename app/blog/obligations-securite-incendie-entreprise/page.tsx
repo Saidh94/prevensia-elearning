@@ -248,8 +248,8 @@ export default function ArticleObligationsIncendiePage() {
         <section>
           <h2 className="text-2xl font-bold text-slate-900">Articles liés</h2>
           <div className="mt-4 flex flex-wrap gap-3">
-            <Link href="/blog/formation-sst-entreprise-obligations" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
-              Obligations SST en entreprise →
+            <Link href="/blog/formation-ssiap-securite-incendie" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
+              SSIAP et sécurité incendie →
             </Link>
             <Link href="/blog/duree-validite-habilitation-electrique" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
               Durée de validité habilitation →
@@ -262,13 +262,13 @@ export default function ArticleObligationsIncendiePage() {
       <section className="bg-slate-950 py-12 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl font-bold">Former vos équipes à la sécurité incendie</h2>
-          <p className="mt-3 text-slate-300">Extincteurs · Guide-file · EPI · Intra-entreprise · Qualiopi</p>
+          <p className="mt-3 text-slate-300">Exploitation SSI · Sprinkler · Intra-entreprise · Qualiopi</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/demande-devis?type=incendie" className="rounded-xl bg-red-600 px-6 py-3 font-semibold hover:bg-red-700 transition-colors">
               Demander un devis
             </Link>
-            <Link href="/formation-securite-incendie" className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold hover:bg-white/20 transition-colors">
-              Voir la formation incendie
+            <Link href="/formation-ssi" className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold hover:bg-white/20 transition-colors">
+              Voir la formation SSI
             </Link>
           </div>
           <p className="mt-6 text-sm text-slate-400">
