@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { COMPANY } from "@/lib/company";
+import { ResetCookieNoticeButton } from "@/components/site/ResetCookieNoticeButton";
 
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
@@ -12,7 +13,7 @@ export default function PolitiqueConfidentialitePage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
       <h1 className="text-3xl font-bold text-slate-900">Politique de confidentialité</h1>
-      <p className="mt-2 text-sm text-slate-500">Dernière mise à jour : septembre 2026</p>
+      <p className="mt-2 text-sm text-slate-500">Dernière mise à jour : novembre 2026</p>
 
       <section className="mt-10 space-y-3 text-sm text-slate-700">
         <h2 className="text-lg font-semibold text-slate-900">1. Responsable du traitement</h2>
@@ -64,12 +65,14 @@ export default function PolitiqueConfidentialitePage() {
           <li><strong>Resend :</strong> envoi des e-mails transactionnels et de prospection commerciale.</li>
           <li><strong>Stripe :</strong> traitement des paiements en ligne.</li>
           <li>
-            <strong>Anthropic :</strong> fournisseur de l'assistant conversationnel (chatbot) et de l'outil de
-            rédaction assistée des e-mails de prospection. Les échanges avec le chatbot et les données de contact
-            des prospects peuvent lui être transmis à seule fin de générer une réponse ou un e-mail ; nous vous
-            invitons à ne pas transmettre de données sensibles via cet outil.
+            <strong>Anthropic (Claude AI) :</strong> fournisseur de l'assistant conversationnel (chatbot) présent
+            sur ce site. Le contenu de vos messages avec le chatbot est transmis à Anthropic uniquement pour
+            générer la réponse. Anthropic agit en qualité de sous-traitant au sens de l'article 28 du RGPD ;
+            un accord de traitement des données (DPA) est en place. Nous vous déconseillons de communiquer des
+            données personnelles sensibles via le chatbot. Anthropic est établie aux États-Unis — voir section 9
+            pour les garanties applicables aux transferts internationaux.
           </li>
-          <li><strong>n8n (hébergement Hetzner) :</strong> automatisation de la gestion de nos prospects (CRM).</li>
+          <li><strong>n8n (hébergement Hetzner, Allemagne) :</strong> automatisation de la gestion de nos prospects (CRM).</li>
         </ul>
         <p>Vos données ne sont jamais vendues ni cédées à des tiers à des fins commerciales.</p>
       </section>
@@ -103,11 +106,25 @@ export default function PolitiqueConfidentialitePage() {
         </p>
       </section>
 
-      <section className="mt-10 space-y-3 text-sm text-slate-700">
+      <section id="cookies" className="mt-10 space-y-3 text-sm text-slate-700">
         <h2 className="text-lg font-semibold text-slate-900">8. Cookies</h2>
         <p>
-          Ce site utilise uniquement des cookies techniques strictement nécessaires (authentification, session). Aucun cookie publicitaire ou de tracking tiers n'est déposé sans votre accord.
+          Ce site utilise <strong>uniquement des cookies techniques strictement nécessaires</strong> à son
+          fonctionnement : maintien de la session, sécurité des formulaires et préférences d&apos;affichage.
+          Ces cookies sont indispensables et ne peuvent pas être désactivés sans altérer le service.
+          Conformément aux lignes directrices de la CNIL, ils sont exemptés de l&apos;obligation de recueil
+          du consentement (article 82 de la loi Informatique et Libertés).
         </p>
+        <p>
+          <strong>Aucun cookie publicitaire, ni traceur de navigation tiers</strong> n&apos;est déposé sur votre
+          appareil.
+        </p>
+        <p>
+          Un bandeau d&apos;information s&apos;affiche lors de votre première visite et reste masqué pendant
+          13 mois (durée maximale recommandée par la CNIL). Vous pouvez réinitialiser cet affichage à tout
+          moment en cliquant sur le lien « Paramètres cookies » en bas de page, ou via le bouton ci-dessous.
+        </p>
+        <ResetCookieNoticeButton />
       </section>
 
       <section className="mt-10 space-y-3 text-sm text-slate-700">

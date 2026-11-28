@@ -229,7 +229,7 @@ export default function Home() {
       <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
         <p className="text-2xl font-bold text-white sm:text-3xl">OPCO</p>
         <p className="mt-1 text-[11px] uppercase tracking-wider text-slate-300">
-          {COMPANY.qualiopiObtenu ? "Financement éligible" : "Renseignez votre OPCO"}
+          {COMPANY.qualiopiObtenu ? "Financement éligible" : "Financement possible"}
         </p>
       </div>
     </div>

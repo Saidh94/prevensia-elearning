@@ -155,6 +155,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/politique-confidentialite#cookies" className="hover:text-white">
+                  Paramètres cookies
+                </Link>
+              </li>
+              <li>
                 <Link href="/qualite" className="hover:text-white">
                   Qualité &amp; Qualiopi
                 </Link>
