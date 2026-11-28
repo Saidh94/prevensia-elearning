@@ -101,19 +101,19 @@ const testimonials = [
     name: "Nadia B.",
     role: "Responsable RH · Logistique Seine-et-Marne",
     formation: "Formation H0B0",
-    text: "Nos caristes avaient des missions proches des armoires électriques sans aucune formation. Le parcours H0B0 e-learning a été parfait : chacun l’a suivi à son rythme et l’entretien final a permis de valider les acquis. Devis traité en moins de 24h.",
+    text: "Nos caristes avaient des missions proches des armoires électriques sans aucune formation. Le parcours H0B0 e-learning a été parfait : chacun l'a suivi à son rythme et l'entretien final a permis de valider les acquis. Devis traité en moins de 24h.",
   },
   {
     name: "Karim M.",
     role: "Responsable technique · ERP catégorie 2",
     formation: "Formation Exploitation SSI",
-    text: "Après le départ de notre prestataire SSI, nous avions besoin de monter en compétence rapidement sur notre tableau CMSI. La formation d’une journée a été d’un niveau très opérationnel — on repart avec des procédures claires pour gérer une alarme et coordonner les secours.",
+    text: "Après le départ de notre prestataire SSI, nous avions besoin de monter en compétence rapidement sur notre tableau CMSI. La formation d'une journée a été d'un niveau très opérationnel — on repart avec des procédures claires pour gérer une alarme et coordonner les secours.",
   },
   {
     name: "Sophie L.",
     role: "HSE · Industrie chimique Val-de-Marne",
     formation: "Formation ATEX NIV 0",
-    text: "Nous avions du personnel administratif qui circule en zone ATEX. Le parcours e-learning a été simple à déployer sur l’ensemble du site, avec une attestation nominative pour chaque salarié. Je recommande pour toute sensibilisation rapide avant intervention.",
+    text: "Nous avions du personnel administratif qui circule en zone ATEX. Le parcours e-learning a été simple à déployer sur l'ensemble du site, avec une attestation nominative pour chaque salarié. Je recommande pour toute sensibilisation rapide avant intervention.",
   },
 ];
 
@@ -200,7 +200,7 @@ export default function Home() {
     </div>
 
     <h1 className="mx-auto max-w-3xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[3.25rem]">
-      L’expert en formation sécurité&nbsp;professionnelle.
+      L'expert en formation sécurité&nbsp;professionnelle.
       <span className="mt-2 block text-red-400">
         H0B0 · ATEX · SSI · Sprinkler · Coordination SSI.
       </span>
@@ -512,7 +512,7 @@ export default function Home() {
                 Pourquoi les employeurs et les apprenants nous choisissent
               </h2>
               <p className="mt-4 text-slate-600">
-                Une logique simple : la formation prépare, l’employeur délivre l’habilitation,
+                Une logique simple : la formation prépare, l'employeur délivre l'habilitation,
                 et nous facilitons toute la chaîne de bout en bout.
               </p>
             </div>
@@ -549,7 +549,7 @@ export default function Home() {
                 <h3 className="mt-5 text-xl font-bold">Traçabilité et attestations</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   Plateforme apprenant, suivi des progressions, quiz avec corrigés
-                  explicatifs, attestations PDF prêtes à archiver. Pour l’employeur,
+                  explicatifs, attestations PDF prêtes à archiver. Pour l'employeur,
                   un accès dédié pour piloter ses inscrits.
                 </p>
               </div>
@@ -565,19 +565,19 @@ export default function Home() {
                 Questions fréquentes
               </p>
               <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
-                Les questions qu’on nous pose souvent
+                Les questions qu'on nous pose souvent
               </h2>
             </div>
 
             <div className="mt-10 grid gap-4">
               <details className="group rounded-2xl border border-slate-200 bg-white p-5 open:shadow-md">
                 <summary className="cursor-pointer list-none text-base font-semibold text-slate-900">
-                  La formation me délivre-t-elle l’habilitation électrique ?
+                  La formation me délivre-t-elle l'habilitation électrique ?
                   <span className="float-right text-red-700 group-open:rotate-180 transition">▼</span>
                 </summary>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   Non. La formation Prevensia vous prépare et atteste de vos acquis
-                  théoriques. Le titre d’habilitation est délivré par votre employeur
+                  théoriques. Le titre d'habilitation est délivré par votre employeur
                   selon votre poste, vos tâches réelles et votre aptitude médicale,
                   conformément au Code du travail (R.4544-10) et à la NF C 18-510.
                 </p>
@@ -599,7 +599,7 @@ export default function Home() {
 
               <details className="group rounded-2xl border border-slate-200 bg-white p-5 open:shadow-md">
                 <summary className="cursor-pointer list-none text-base font-semibold text-slate-900">
-                  Est-ce finançable par l’OPCO ou France Travail ?
+                  Est-ce finançable par l'OPCO ou France Travail ?
                   <span className="float-right text-red-700 group-open:rotate-180 transition">▼</span>
                 </summary>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
@@ -609,13 +609,13 @@ export default function Home() {
 
               <details className="group rounded-2xl border border-slate-200 bg-white p-5 open:shadow-md">
                 <summary className="cursor-pointer list-none text-base font-semibold text-slate-900">
-                  Quelle est la durée de validité d’une habilitation ?
+                  Quelle est la durée de validité d'une habilitation ?
                   <span className="float-right text-red-700 group-open:rotate-180 transition">▼</span>
                 </summary>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   La NF C 18-510 recommande un recyclage tous les 3 ans pour le maintien
-                  des compétences. L’employeur reste libre de demander un recyclage plus
-                  fréquent si l’environnement de travail le justifie.
+                  des compétences. L'employeur reste libre de demander un recyclage plus
+                  fréquent si l'environnement de travail le justifie.
                 </p>
               </details>
 
@@ -627,7 +627,7 @@ export default function Home() {
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   Oui. Toutes nos formations encadrées peuvent être organisées en
                   intra-entreprise sur votre site, partout en France. Le devis intègre
-                  les frais de déplacement et l’adaptation du contenu à vos installations
+                  les frais de déplacement et l'adaptation du contenu à vos installations
                   réelles.
                 </p>
               </details>
@@ -817,14 +817,14 @@ export default function Home() {
               </h2>
 
               <p className="mt-5 text-base leading-8 text-slate-600">
-                Formation dédiée à l’exploitation des systèmes de sécurité
+                Formation dédiée à l'exploitation des systèmes de sécurité
                 incendie, à la compréhension de leur architecture et à la
-                conduite à tenir face aux événements d’alarme, de défaut ou de
+                conduite à tenir face aux événements d'alarme, de défaut ou de
                 mise en sécurité.
               </p>
 
               <p className="mt-4 text-base leading-8 text-slate-600">
-                L’approche est conçue pour les exploitants, les responsables
+                L'approche est conçue pour les exploitants, les responsables
                 techniques, les services maintenance et les référents sécurité
                 évoluant dans des contextes ERP, Code du travail, ICPE ou IGH.
               </p>
@@ -835,7 +835,7 @@ export default function Home() {
                     Exploitation réelle du SSI
                   </p>
                   <p className="mt-2 text-sm leading-7 text-slate-600">
-                    Comprendre les chaînes de détection, l’alarme, la mise en
+                    Comprendre les chaînes de détection, l'alarme, la mise en
                     sécurité et les réactions attendues face aux défauts.
                   </p>
                 </div>
@@ -846,7 +846,7 @@ export default function Home() {
                   </p>
                   <p className="mt-2 text-sm leading-7 text-slate-600">
                     Lecture structurée des logiques NF S 61, ERP, Code du
-                    travail, ICPE, IGH et principes APSAD liés à l’exploitation.
+                    travail, ICPE, IGH et principes APSAD liés à l'exploitation.
                   </p>
                 </div>
               </div>
@@ -904,20 +904,20 @@ export default function Home() {
               </p>
             </div>
 
-            <div className=”mt-8 grid gap-6 md:grid-cols-3”>
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
               {testimonials.map((item) => (
                 <div
                   key={item.name}
-                  className=”flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm”
+                  className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
                 >
-                  <div className=”text-amber-500 text-base tracking-wide”>★★★★★</div>
-                  <p className=”mt-4 flex-1 text-sm leading-7 text-slate-600 italic”>
+                  <div className="text-amber-500 text-base tracking-wide">★★★★★</div>
+                  <p className="mt-4 flex-1 text-sm leading-7 text-slate-600 italic">
                     &ldquo;{item.text}&rdquo;
                   </p>
-                  <div className=”mt-5 border-t border-slate-100 pt-4”>
-                    <p className=”text-sm font-bold text-slate-900”>{item.name}</p>
-                    <p className=”text-xs text-slate-500 mt-0.5”>{item.role}</p>
-                    <span className=”mt-2 inline-block rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-medium text-red-700”>
+                  <div className="mt-5 border-t border-slate-100 pt-4">
+                    <p className="text-sm font-bold text-slate-900">{item.name}</p>
+                    <p className="text-xs text-slate-500 mt-0.5">{item.role}</p>
+                    <span className="mt-2 inline-block rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-medium text-red-700">
                       {item.formation}
                     </span>
                   </div>
