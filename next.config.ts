@@ -5,6 +5,13 @@ const nextConfig: NextConfig = {
     // Les erreurs TS dans les pages admin/api n'empêchent plus le déploiement
     ignoreBuildErrors: true,
   },
+
+  // Optimisation images : servir WebP/AVIF automatiquement quand le navigateur le supporte
+  images: {
+    formats: ["image/avif", "image/webp"],
+    // Mise en cache côté CDN Vercel : 60 s min, 1 an max (immutable pour les assets hachés)
+    minimumCacheTTL: 60,
+  },
   async redirects() {
     return [
       // Toutes les variantes BS/BE → canonical /modules/bsbe
@@ -58,6 +65,26 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // Cache long pour les fichiers statiques téléchargeables (PDF, DOCX)
+      {
+        source: "/downloads/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400, stale-while-revalidate=604800",
+          },
+        ],
+      },
+      // Cache long pour les images e-learning (ne changent pas souvent)
+      {
+        source: "/elearning/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=2592000",
+          },
+        ],
+      },
       {
         source: "/(.*)",
         headers: [

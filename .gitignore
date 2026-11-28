@@ -47,4 +47,7 @@ next-env.d.ts
 PREVENSIA-*.pdf
 public/elearning/atex/.testwrite
 
+# Fichiers WebP générés automatiquement (conversion gérée par next/image, pas à committer)
+public/elearning/**/*.webp
+
 Pack-Documentaire-Qualiopi/
