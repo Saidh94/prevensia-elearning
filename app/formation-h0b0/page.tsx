@@ -170,7 +170,7 @@ export default function FormationH0B0Page() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
             <span>✓ Conforme NF C 18-510</span>
             <span>✓ Accès e-learning immédiat</span>
             <span>✓ Attestation incluse</span>
@@ -258,7 +258,7 @@ export default function FormationH0B0Page() {
             {[
               { titre: "Accès e-learning complet", texte: "19 chapitres structurés, quiz de validation, support PDF téléchargeable. Accès immédiat à l'inscription." },
               { titre: "Entretien avec un formateur", texte: "À la fin du parcours e-learning, un entretien individuel avec un formateur Prevensia valide vos acquis et prépare la délivrance de l'habilitation par l'employeur." },
-              { titre: "Attestation de formation", texte: "Document Qualiopi remis à l'apprenant et à l'employeur, base pour la délivrance du titre d'habilitation." },
+              { titre: "Attestation de formation", texte: "Document officiel remis à l'apprenant et à l'employeur, base pour la délivrance du titre d'habilitation." },
             ].map((c) => (
               <div key={c.titre} className="rounded-2xl border border-slate-200 p-6">
                 <h3 className="font-bold text-slate-900">{c.titre}</h3>
@@ -294,7 +294,7 @@ export default function FormationH0B0Page() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold">Prêt à obtenir votre habilitation H0B0 ?</h2>
           <p className="mt-4 text-lg text-slate-300">
-            Accès e-learning immédiat. Entretien avec un formateur à la fin du parcours. Attestation Qualiopi.
+            Accès e-learning immédiat. Entretien avec un formateur à la fin du parcours. Attestation de formation.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link

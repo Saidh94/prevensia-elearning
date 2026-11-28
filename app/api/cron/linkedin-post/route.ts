@@ -54,7 +54,7 @@ Références autorisées : NF S 61-931, NF S 61-932. Ne jamais citer APAVE.`,
     formation: "Financement OPCO",
     prompt: `Rédige un post LinkedIn professionnel en français pour PREVENSIA FORMATION sur le financement OPCO des formations sécurité (H0B0, ATEX, SSI, Sprinkler, Coordination SSI).
 Accroche forte, corps 3-4 paragraphes, CTA vers https://prevensia-formation.fr, 5 hashtags.
-Explique comment un RH ou un responsable formation peut faire financer les formations sécurité obligatoires via l'OPCO ou le FNE-Formation. PREVENSIA est en démarche Qualiopi. Commence par un emoji. ~250-300 mots.`,
+Explique comment un RH ou un responsable formation peut faire financer les formations sécurité obligatoires via l'OPCO ou le FNE-Formation. Commence par un emoji. ~250-300 mots.`,
   },
   {
     formation: "Sprinkler",

@@ -5,8 +5,8 @@ export const atexModuleContent: ModuleContent = {
   shortTitle: "ATEX NIV 0",
   subtitle:
     "Parcours e-learning de sensibilisation aux atmosphères explosives, destiné à toute personne amenée à travailler, intervenir ou évoluer dans un environnement susceptible de présenter un risque d'explosion lié à des gaz, vapeurs ou poussières inflammables.",
-  duration: "E-learning 2h + entretien de validation 30 min",
-  deliveryFormat: "E-learning autonome 2h + entretien de validation 30 min",
+  duration: "E-learning 3h à 4h + entretien de validation 30 min",
+  deliveryFormat: "E-learning autonome 3h à 4h + entretien de validation 30 min",
   level: "Débutant à intermédiaire",
   objective:
     "Comprendre ce qu'est une atmosphère explosive, identifier les zones ATEX (gaz et poussières), connaître le mécanisme d'une explosion et ses 6 conditions, appliquer les mesures de prévention adaptées, utiliser les EPI appropriés et respecter la signalisation réglementaire en zone ATEX.",

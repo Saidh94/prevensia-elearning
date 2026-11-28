@@ -30,15 +30,13 @@ export default function MentionsLegalesPage() {
         <p><strong>Code NAF / APE :</strong> 85.59A — Formation continue d'adultes</p>
         <p><strong>Convention collective :</strong> Organismes de formation — IDCC 1516</p>
         <p><strong>Adresse du siège social :</strong> {COMPANY.addressFull}</p>
-        {COMPANY.nda ? (
+        {COMPANY.nda && (
           <p><strong>Numéro de déclaration d'activité de formation :</strong> {COMPANY.nda}</p>
-        ) : (
-          <p><strong>Numéro de déclaration d'activité de formation :</strong> <em className="text-slate-400">En cours d&apos;obtention</em></p>
         )}
         {COMPANY.qualiopiObtenu ? (
           <p><strong>Certification Qualiopi :</strong> Organisme certifié Qualiopi au titre de la catégorie Actions de formation.</p>
         ) : (
-          <p><strong>Démarche Qualiopi :</strong> Certification visée — Actions de formation (audit prévu prochainement).</p>
+          <p><strong>Qualité :</strong> Organisme de formation soumis aux exigences de la réforme de la formation professionnelle (Art. L6351-1 C. trav.).</p>
         )}
         <p><strong>Téléphone :</strong> {COMPANY.phone}</p>
         <p><strong>Email :</strong> {COMPANY.email}</p>

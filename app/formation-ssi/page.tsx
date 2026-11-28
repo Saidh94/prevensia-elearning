@@ -12,11 +12,11 @@ export const metadata = {
   alternates: { canonical: "https://prevensia-formation.fr/formation-ssi" },
   title: "Formation Exploitation SSI — SDI, CMSI, DAS, NF S 61 | PREVENSIA",
   description:
-    "Formation SSI pour exploitants et responsables techniques : SDI, CMSI, UGA, DAS, normes NF S 61. ERP / IGH / ICPE. Qualiopi. Devis sous 48h.",
+    "Formation SSI pour exploitants et responsables techniques : SDI, CMSI, UGA, DAS, normes NF S 61. ERP / IGH / ICPE. Devis sous 48h.",
   openGraph: {
     title: "Formation Exploitation SSI — SDI, CMSI, DAS, NF S 61 | PREVENSIA",
     description:
-      "Formation exploitation SSI pour responsables techniques : SDI, CMSI, UGA, DAS, normes NF S 61. ERP / IGH. Qualiopi. Devis 48h.",
+      "Formation exploitation SSI pour responsables techniques : SDI, CMSI, UGA, DAS, normes NF S 61. ERP / IGH. Devis 48h.",
     url: "https://prevensia-formation.fr/formation-ssi",
   },
   keywords: [
@@ -122,7 +122,7 @@ export default function FormationSSI() {
             <span>✓ Normes NF S 61</span>
             <span>✓ ERP / IGH / ICPE</span>
             <span>✓ E-learning inclus</span>
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
           </div>
         </div>
       </section>

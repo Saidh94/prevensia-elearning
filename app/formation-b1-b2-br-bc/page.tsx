@@ -170,7 +170,7 @@ export default function FormationB1B2BrBcPage() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
             <span>✓ Conforme NF C 18-510</span>
             <span>✓ E-learning + présentiel</span>
             <span>✓ Attestation incluse</span>

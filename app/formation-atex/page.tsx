@@ -25,7 +25,7 @@ export const metadata = {
   openGraph: {
     title: "Formation ATEX — Atmosphères Explosives E-learning",
     description:
-      "Parcours e-learning ATEX 2h conforme aux objectifs de formation de la directive 1999/92/CE. Zones gaz et poussières, marquage Ex, EPI, conduite à tenir. 129 € HT — attestation incluse.",
+      "Parcours e-learning ATEX conforme aux objectifs de formation de la directive 1999/92/CE. Zones gaz et poussières, marquage Ex, EPI, conduite à tenir. 129 € HT — attestation incluse.",
     url: "https://prevensia-formation.fr/formation-atex",
   },
 };
@@ -59,7 +59,7 @@ const faqItems = [
   {
     question: "Quel est le prix de la formation ATEX ?",
     answer:
-      "PREVENSIA propose trois niveaux : Niveau 0 (sensibilisation) à 129 € HT — e-learning 2h + entretien de validation 30 min + attestation incluse. Niveau 1 (intervenant sur équipements) à 490 € HT — e-learning 5-6h + classe virtuelle 4h avec formateur + avis de formation ATEX N1 (transmis à l'employeur). Niveau 2 (référent / encadrant) à partir de 990 € HT — e-learning 7h + journée présentielle 7h avec formateur + avis de formation ATEX N2 (transmis à l'employeur), sur devis selon l'effectif et le site.",
+      "PREVENSIA propose trois niveaux : Niveau 0 (sensibilisation) à 129 € HT — e-learning 3h à 4h + entretien de validation 30 min + attestation incluse. Niveau 1 (intervenant sur équipements) à 490 € HT — e-learning 5-6h + classe virtuelle 4h avec formateur + avis de formation ATEX N1 (transmis à l'employeur). Niveau 2 (référent / encadrant) à partir de 990 € HT — e-learning 7h + journée présentielle 7h avec formateur + avis de formation ATEX N2 (transmis à l'employeur), sur devis selon l'effectif et le site.",
   },
 ];
 
@@ -168,7 +168,7 @@ export default function FormationAtexPage() {
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
-            Parcours e-learning de 2h pour comprendre les risques ATEX, identifier
+            Parcours e-learning pour comprendre les risques ATEX, identifier
             les zones classées, utiliser les équipements certifiés Ex et adopter les bons
             comportements. Conforme à la directive 99/92/CE et au Code du travail.
           </p>
@@ -205,7 +205,7 @@ export default function FormationAtexPage() {
             <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-amber-700">NIV 0 — Sensibilisation</p>
               <p className="mt-2 text-3xl font-bold text-slate-900"><BFPrice original={129} unit="€ HT" /></p>
-              <p className="mt-1 text-sm text-slate-600">E-learning 2h + entretien 30 min · Attestation de sensibilisation</p>
+              <p className="mt-1 text-sm text-slate-600">E-learning 3-4h + entretien 30 min · Attestation de sensibilisation</p>
             </div>
             <div className="rounded-2xl border border-slate-300 bg-slate-50 p-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-slate-600">NIV 1 — Intervenant</p>

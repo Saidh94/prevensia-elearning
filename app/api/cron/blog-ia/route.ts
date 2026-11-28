@@ -45,7 +45,7 @@ const THEMES = [
     title: "Financement OPCO des formations sécurité : guide pratique pour les RH",
     keywords: ["financement OPCO formation sécurité", "FNE-Formation", "Qualiopi", "formation H0B0 OPCO", "ATEX financement"],
     category: "atex",
-    angle: "Comment financer les formations H0B0, ATEX, SSI, Sprinkler et Coordination SSI via l'OPCO ou le FNE-Formation ? PREVENSIA FORMATION est en démarche Qualiopi. Guide étape par étape pour les responsables RH et formation.",
+    angle: "Comment financer les formations H0B0, ATEX, SSI, Sprinkler et Coordination SSI via l'OPCO ou le FNE-Formation ? Guide étape par étape pour les responsables RH et formation.",
   },
 ];
 
@@ -112,7 +112,7 @@ Structure requise (en Markdown) :
 Règles :
 - Ton professionnel mais accessible
 - Mentionner les financements OPCO et FNE-Formation disponibles
-- Mentionner la démarche qualité de PREVENSIA FORMATION (audit Qualiopi en cours)
+- Mentionner la démarche qualité et le sérieux pédagogique de PREVENSIA FORMATION
 - Terminer par un CTA : "Demandez un devis sur prevensia-formation.fr"
 - Ne jamais inventer de chiffres, statistiques ou références normatives non vérifiables
 - Seules références autorisées : NF C 18-510 (A1/A2), NF S 61-931, NF S 61-932, Code du travail, directive ATEX 1999/92/CE, règles APSAD

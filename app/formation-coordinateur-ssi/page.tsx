@@ -349,7 +349,7 @@ export default function FormationCoordinateurSSI() {
             Formation Coordination SSI — grille tarifaire 2026
           </h2>
           <p className="mt-4 max-w-3xl leading-8 text-slate-300">
-            La formation peut être financée sur fonds propres entreprise. Le financement via OPCO ou FNE-Formation est possible sous réserve d&apos;accord du financeur — la certification Qualiopi est requise par les OPCO (art. L6316-1 C. trav.) et fait l&apos;objet d&apos;une démarche en cours chez PREVENSIA FORMATION.
+            La formation peut être financée sur fonds propres entreprise ou plan de formation. Le financement via OPCO ou FNE-Formation est possible sous réserve d&apos;accord du financeur — renseignez-vous auprès de votre OPCO de branche.
           </p>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
@@ -539,7 +539,7 @@ export default function FormationCoordinateurSSI() {
             Formez votre Coordinateur SSI avec PREVENSIA
           </h2>
           <p className="mt-3 text-orange-100">
-            Organisme de formation · Démarche Qualiopi en cours · Devis sous 48 h
+            Organisme de formation · Devis sous 48 h
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link

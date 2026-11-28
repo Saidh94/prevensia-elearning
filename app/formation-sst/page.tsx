@@ -133,7 +133,7 @@ export default function FormationSST() {
             <span>✓ SST initial 14h</span>
             <span>✓ MAC SST 7h</span>
             <span>✓ Intra-entreprise France entière</span>
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
           </div>
         </div>
       </section>

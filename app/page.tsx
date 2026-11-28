@@ -13,12 +13,12 @@ import { isBFActive } from "@/lib/blackfriday";
 
 const qualiopiOgSuffix = COMPANY.qualiopiObtenu
   ? "Certifiées Qualiopi"
-  : "Démarche Qualiopi Engagée";
+  : "Formations Sécurité";
 
 export const metadata: Metadata = {
   title: "PREVENSIA FORMATION — H0B0 e-learning, ATEX, SSI, Sprinkler, Coordination SSI",
   description:
-    "Organisme de formation — démarche Qualiopi engagée. H0B0 100 % e-learning, ATEX NIV 0, Exploitation SSI, Exploitation Sprinkler, Coordination SSI. Île-de-France. By PREVENSIA GROUPE.",
+    "Organisme de formation. H0B0 100 % e-learning, ATEX NIV 0, Exploitation SSI, Exploitation Sprinkler, Coordination SSI. Attestations reconnues employeur. Île-de-France. By PREVENSIA GROUPE.",
   alternates: { canonical: "https://prevensia-formation.fr" },
   openGraph: {
     title: `PREVENSIA FORMATION by PREVENSIA GROUPE — Formations Sécurité ${qualiopiOgSuffix}`,
@@ -155,7 +155,7 @@ export default function Home() {
         <div className="flex items-center gap-2.5">
           <QualiopiMark size={36} className="h-auto w-9 shrink-0 text-white" />
           <span className="text-xs font-bold uppercase tracking-wide text-white">
-            Démarche Qualiopi engagée
+            Attestations reconnues employeur
           </span>
         </div>
 
@@ -189,7 +189,7 @@ export default function Home() {
         by PREVENSIA GROUPE
       </p>
       <span className="inline-flex rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-sm font-semibold text-white/80 backdrop-blur">
-        Démarche Qualiopi engagée — Actions de formation
+        Attestations reconnues employeur — Actions de formation
       </span>
     </div>
 
@@ -209,9 +209,9 @@ export default function Home() {
     {/* Preuve sociale au-dessus du pli */}
     <div className="mx-auto mt-8 grid max-w-2xl grid-cols-2 gap-3 text-center md:grid-cols-4">
       <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
-        <p className="text-2xl font-bold text-red-400 sm:text-3xl">Qualiopi</p>
+        <p className="text-2xl font-bold text-red-400 sm:text-3xl">NF C 18-510</p>
         <p className="mt-1 text-[11px] uppercase tracking-wider text-slate-300">
-          {COMPANY.qualiopiObtenu ? "Certifié actions de formation" : "Démarche engagée"}
+          {COMPANY.qualiopiObtenu ? "Certifié Qualiopi" : "Attestations employeur"}
         </p>
       </div>
       <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
@@ -229,7 +229,7 @@ export default function Home() {
       <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
         <p className="text-2xl font-bold text-white sm:text-3xl">OPCO</p>
         <p className="mt-1 text-[11px] uppercase tracking-wider text-slate-300">
-          {COMPANY.qualiopiObtenu ? "Financement éligible" : "Financement dès certification"}
+          {COMPANY.qualiopiObtenu ? "Financement éligible" : "Renseignez votre OPCO"}
         </p>
       </div>
     </div>
@@ -330,7 +330,7 @@ export default function Home() {
                 <QualiopiMark size={56} className="h-auto w-14 shrink-0 text-blue-700 sm:w-16" />
                 <div>
                   <p className="text-sm font-bold text-slate-900">
-                    Démarche Qualiopi engagée
+                    Attestations reconnues employeur
                   </p>
                   <p className="mt-1 text-sm text-slate-600">
                     Pour les actions de formation.

@@ -156,7 +156,7 @@ export default function FormationSecuriteIncendie() {
             <span>✓ Guide-file / Serre-file</span>
             <span>✓ EPI</span>
             <span>✓ Intra-entreprise</span>
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
           </div>
         </div>
       </section>

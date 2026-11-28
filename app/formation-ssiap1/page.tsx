@@ -172,7 +172,7 @@ export default function FormationSsiap1Page() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
-            <span>✓ Démarche Qualiopi engagée</span>
+            <span>✓ Attestation de formation</span>
             <span>✓ Bases théoriques SSIAP1</span>
             <span>✓ E-learning inclus dans nos formations</span>
             <span>✓ Max 12 stagiaires · Suivi individuel</span>

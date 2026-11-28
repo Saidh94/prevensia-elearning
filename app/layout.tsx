@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | PREVENSIA FORMATION",
   },
   description:
-    "Organisme de formation Qualiopi — habilitation électrique H0B0/H0V (NF C 18-510 A2), ATEX NIV 0/1/2, Exploitation SSI, Exploitation Sprinkler, Coordination SSI. Présentiel et e-learning. Paris / Île-de-France.",
+    "Organisme de formation — habilitation électrique H0B0/H0V (NF C 18-510 A2), ATEX NIV 0/1/2, Exploitation SSI, Exploitation Sprinkler, Coordination SSI. Attestations reconnues employeur. Présentiel et e-learning. Paris / Île-de-France.",
   keywords: [
     "habilitation électrique H0B0",
     "formation H0B0 H0V",
@@ -45,13 +45,13 @@ export const metadata: Metadata = {
     title:
       "PREVENSIA FORMATION | H0B0, ATEX, SSI, Sprinkler, Coordination SSI",
     description:
-      "Organisme de formation Qualiopi : habilitation électrique H0B0/H0V, ATEX NIV 0/1/2, SSI, Sprinkler, Coordination SSI. Présentiel et e-learning. Paris / IDF.",
+      "Organisme de formation — habilitation électrique H0B0/H0V, ATEX NIV 0/1/2, SSI, Sprinkler, Coordination SSI. Attestations reconnues employeur. Présentiel et e-learning. Paris / IDF.",
     images: [
       {
         url: "/images/logo-prevensia-formation.jpg",
         width: 1200,
         height: 630,
-        alt: "PREVENSIA FORMATION — organisme de formation Qualiopi",
+        alt: "PREVENSIA FORMATION — organisme de formation sécurité",
       },
     ],
   },

@@ -26,7 +26,7 @@ export const modulesContent: Record<string, ModuleContent> = {
   shortTitle: "H0B0",
   subtitle:
     "Parcours e-learning de sensibilisation au risque électrique destiné aux personnels non électriciens amenés à évoluer dans un environnement comportant des installations électriques.",
-  duration: "1 h 20 à 1 h 45",
+  duration: "1 h 30 à 2 h",
   deliveryFormat: "E-learning autonome + entretien de validation 30 min",
   level: "Débutant",
   objective:

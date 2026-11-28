@@ -134,7 +134,7 @@ export default function FormationBsBeManoeuvrePage() {
           </div>
 
           <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
             <span>✓ Conforme NF C 18-510</span>
             <span>✓ E-learning + classe virtuelle</span>
             <span>✓ Attestation incluse</span>
@@ -210,7 +210,7 @@ export default function FormationBsBeManoeuvrePage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold">Obtenir l&apos;habilitation BS / BE Manœuvre</h2>
           <p className="mt-4 text-lg text-slate-300">
-            Formation e-learning avec classe virtuelle. Attestation Qualiopi délivrée à l&apos;issue.
+            Formation e-learning avec classe virtuelle. Attestation de formation délivrée à l&apos;issue.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/inscription" className="rounded-xl bg-red-600 px-8 py-4 font-semibold hover:bg-red-700 transition-colors">

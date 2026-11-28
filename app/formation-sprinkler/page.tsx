@@ -7,11 +7,11 @@ export const metadata = {
   alternates: { canonical: "https://prevensia-formation.fr/formation-sprinkler" },
   title: "Formation Exploitation Sprinkler — EN 12845, APSAD R1 | PREVENSIA",
   description:
-    "Formation sprinkler pour responsables techniques : fonctionnement, surveillance, EN 12845, APSAD R1, NFPA 13. Qualiopi. Intra-entreprise. Devis 48h.",
+    "Formation sprinkler pour responsables techniques : fonctionnement, surveillance, EN 12845, APSAD R1, NFPA 13. Intra-entreprise. Devis 48h.",
   openGraph: {
     title: "Formation Exploitation Sprinkler — EN 12845, APSAD R1, NFPA 13",
     description:
-      "Formation sprinkler pour responsables techniques : EN 12845, APSAD R1, NFPA 13. Visite installation incluse (version 2 jours). Qualiopi.",
+      "Formation sprinkler pour responsables techniques : EN 12845, APSAD R1, NFPA 13. Visite installation incluse (version 2 jours).",
     url: "https://prevensia-formation.fr/formation-sprinkler",
   },
   keywords: [
@@ -156,7 +156,7 @@ export default function FormationSprinkler() {
             <span>✓ APSAD R1</span>
             <span>✓ NFPA 13</span>
             <span>✓ Visite installation (2 jours)</span>
-            <span>✓ Qualiopi</span>
+            <span>✓ Attestation de formation</span>
           </div>
         </div>
       </section>
