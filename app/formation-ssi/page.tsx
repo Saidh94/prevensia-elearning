@@ -124,6 +124,19 @@ export default function FormationSSI() {
             <span>✓ E-learning inclus</span>
             <span>✓ Attestation de formation</span>
           </div>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <div className="inline-flex items-center gap-2 rounded-xl border border-green-400/30 bg-green-400/10 px-4 py-2 text-sm font-medium text-green-300">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              Finançable OPCO · Prise en charge jusqu&apos;à 100 %
+            </div>
+            {sessionsDJ.length > 0 && (
+              <div className="inline-flex items-center gap-2 rounded-xl border border-blue-400/30 bg-blue-400/10 px-4 py-2 text-sm font-medium text-blue-300">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Prochaine session : {formatSessionDate(sessionsDJ[0].dateStart)} · {placesRestantes(sessionsDJ[0])} places
+              </div>
+            )}
+          </div>
         </div>
       </section>
 

@@ -461,6 +461,26 @@ export default function DemandeDevisPage() {
                 <p className="mt-3 text-center text-xs text-slate-400">
                   Réponse sous 24h ouvrées
                 </p>
+
+                <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+                  <div className="rounded-xl bg-slate-50 border border-slate-100 px-2 py-3">
+                    <p className="text-lg font-bold text-slate-900">24h</p>
+                    <p className="text-xs text-slate-500 mt-0.5">Réponse garantie</p>
+                  </div>
+                  <div className="rounded-xl bg-slate-50 border border-slate-100 px-2 py-3">
+                    <p className="text-lg font-bold text-slate-900">0 €</p>
+                    <p className="text-xs text-slate-500 mt-0.5">Devis gratuit</p>
+                  </div>
+                  <div className="rounded-xl bg-slate-50 border border-slate-100 px-2 py-3">
+                    <p className="text-lg font-bold text-slate-900">OPCO</p>
+                    <p className="text-xs text-slate-500 mt-0.5">Finançable</p>
+                  </div>
+                </div>
+
+                <div className="mt-4 flex items-center justify-center gap-2 text-xs text-slate-400">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.84 12 19.79 19.79 0 0 1 1.75 3.44 2 2 0 0 1 3.73 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.1 6.1l1.08-1.07a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <a href="tel:+33189629492" className="hover:text-slate-700 transition-colors">01 89 62 94 92</a>
+                </div>
               </div>
             </div>
           </div>

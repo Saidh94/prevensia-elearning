@@ -98,16 +98,22 @@ const formations = [
 
 const testimonials = [
   {
-    name: "Nadia Benyahia",
-    text: "Formation claire, bien structurée et adaptée à notre environnement de travail.",
+    name: "Nadia B.",
+    role: "Responsable RH · Logistique Seine-et-Marne",
+    formation: "Formation H0B0",
+    text: "Nos caristes avaient des missions proches des armoires électriques sans aucune formation. Le parcours H0B0 e-learning a été parfait : chacun l’a suivi à son rythme et l’entretien final a permis de valider les acquis. Devis traité en moins de 24h.",
   },
   {
-    name: "Karim El Mansouri",
-    text: "Très bon niveau technique, avec une vraie compréhension des contraintes d’exploitation.",
+    name: "Karim M.",
+    role: "Responsable technique · ERP catégorie 2",
+    formation: "Formation Exploitation SSI",
+    text: "Après le départ de notre prestataire SSI, nous avions besoin de monter en compétence rapidement sur notre tableau CMSI. La formation d’une journée a été d’un niveau très opérationnel — on repart avec des procédures claires pour gérer une alarme et coordonner les secours.",
   },
   {
-    name: "Sophie Martin",
-    text: "Approche concrète, utile et directement applicable sur site.",
+    name: "Sophie L.",
+    role: "HSE · Industrie chimique Val-de-Marne",
+    formation: "Formation ATEX NIV 0",
+    text: "Nous avions du personnel administratif qui circule en zone ATEX. Le parcours e-learning a été simple à déployer sur l’ensemble du site, avec une attestation nominative pour chaque salarié. Je recommande pour toute sensibilisation rapide avant intervention.",
   },
 ];
 
@@ -871,6 +877,20 @@ export default function Home() {
 
         <section className="bg-slate-100 py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="mb-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {[
+                { stat: "5 formations", label: "au catalogue" },
+                { stat: "100 % e-learning", label: "H0B0 et ATEX NIV 0" },
+                { stat: "24h", label: "délai de réponse devis" },
+                { stat: "Finançable OPCO", label: "prise en charge jusqu'à 100 %" },
+              ].map((item) => (
+                <div key={item.stat} className="rounded-2xl border border-slate-200 bg-white p-5 text-center shadow-sm">
+                  <p className="text-xl font-extrabold text-slate-900">{item.stat}</p>
+                  <p className="mt-1 text-xs text-slate-500">{item.label}</p>
+                </div>
+              ))}
+            </div>
+
             <div className="max-w-3xl">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">
                 Avis clients
@@ -884,19 +904,23 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="mt-8 grid gap-6 md:grid-cols-3">
+            <div className=”mt-8 grid gap-6 md:grid-cols-3”>
               {testimonials.map((item) => (
                 <div
                   key={item.name}
-                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                  className=”flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm”
                 >
-                  <div className="text-amber-500">★★★★★</div>
-                  <p className="mt-4 text-sm leading-7 text-slate-600">
-                    “{item.text}”
+                  <div className=”text-amber-500 text-base tracking-wide”>★★★★★</div>
+                  <p className=”mt-4 flex-1 text-sm leading-7 text-slate-600 italic”>
+                    &ldquo;{item.text}&rdquo;
                   </p>
-                  <p className="mt-5 text-sm font-bold text-slate-900">
-                    {item.name}
-                  </p>
+                  <div className=”mt-5 border-t border-slate-100 pt-4”>
+                    <p className=”text-sm font-bold text-slate-900”>{item.name}</p>
+                    <p className=”text-xs text-slate-500 mt-0.5”>{item.role}</p>
+                    <span className=”mt-2 inline-block rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-medium text-red-700”>
+                      {item.formation}
+                    </span>
+                  </div>
                 </div>
               ))}
             </div>

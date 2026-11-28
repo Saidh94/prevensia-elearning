@@ -201,6 +201,11 @@ export default function FormationAtexPage() {
             <span>✓ Attestation incluse</span>
             <span>✓ Vidéo officielle INRS</span>
           </div>
+
+          <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-green-400/30 bg-green-400/10 px-4 py-2 text-sm font-medium text-green-300">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            Finançable OPCO · Prise en charge jusqu&apos;à 100 %
+          </div>
         </div>
       </section>
 
