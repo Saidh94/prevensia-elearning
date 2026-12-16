@@ -198,9 +198,9 @@ export default function Home() {
       </span>
     </div>
 
-    <h1 className="mx-auto max-w-3xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[3.25rem]">
-      L'expert en formation sécurité&nbsp;professionnelle.
-      <span className="mt-2 block text-red-400">
+    <h1 className="mx-auto max-w-3xl text-balance break-words text-3xl font-bold leading-tight text-white sm:text-5xl lg:text-[3.25rem]">
+      L'expert en formation sécurité professionnelle.
+      <span className="mt-2 block text-2xl text-red-400 sm:text-4xl lg:text-[2.75rem]">
         H0B0 · ATEX · SSI · Sprinkler · Coordination SSI.
       </span>
     </h1>

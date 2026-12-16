@@ -20,21 +20,44 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      {/* Barre utilitaire (desktop) : contact + espaces */}
+      <div className="hidden border-b border-slate-100 bg-slate-50 lg:block">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 text-xs text-slate-600 sm:px-6 lg:px-8">
+          <a
+            href="tel:+33189629492"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap font-semibold text-slate-700 hover:text-red-700"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.84 12 19.79 19.79 0 0 1 1.75 3.44 2 2 0 0 1 3.73 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.1 6.1l1.08-1.07a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            01 89 62 94 92
+            <span className="font-normal text-slate-400">· Devis sous 24 h</span>
+          </a>
+          <div className="flex items-center gap-5 whitespace-nowrap font-medium">
+            <Link href="/dashboard" className="hover:text-red-700">Espace client</Link>
+            <a href="/formateur/dashboard" target="_blank" rel="noopener noreferrer" className="hover:text-red-700">
+              Espace formateur ↗
+            </a>
+            <a href="/employeur/dashboard" target="_blank" rel="noopener noreferrer" className="hover:text-red-700">
+              Espace employeur ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center" onClick={() => setOpen(false)}>
+        <Link href="/" className="flex shrink-0 items-center" onClick={() => setOpen(false)}>
           <Image
             src="/images/logo-prevensia-formation.svg"
             alt="Prevensia Formation — Prévenir · Former · Protéger"
             width={200}
             height={48}
             priority
-            className="h-12 w-auto sm:h-14"
+            className="h-11 w-auto sm:h-12"
           />
         </Link>
 
         {/* Nav desktop */}
-        <nav className="hidden items-center gap-3 text-sm font-medium text-slate-700 lg:flex">
+        <nav className="hidden items-center gap-5 whitespace-nowrap text-sm font-medium text-slate-700 lg:flex xl:gap-6">
           {navLinks.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-red-700">
               {l.label}
@@ -43,43 +66,10 @@ export function Header() {
         </nav>
 
         {/* Actions droite */}
-        <div className="flex items-center gap-2">
-          <a
-            href="tel:+33189629492"
-            className="hidden items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 xl:inline-flex"
-          >
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.84 12 19.79 19.79 0 0 1 1.75 3.44 2 2 0 0 1 3.73 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.1 6.1l1.08-1.07a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            01 89 62 94 92
-          </a>
-
-          <Link
-            href="/dashboard"
-            className="hidden rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 sm:inline-flex"
-          >
-            Espace client
-          </Link>
-
-          <a
-            href="/formateur/dashboard"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 lg:inline-flex"
-          >
-            Formateur ↗
-          </a>
-
-          <a
-            href="/employeur/dashboard"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 lg:inline-flex"
-          >
-            Employeur ↗
-          </a>
-
+        <div className="flex shrink-0 items-center gap-2">
           <Link
             href="/demande-devis"
-            className="rounded-xl bg-red-700 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-800"
+            className="whitespace-nowrap rounded-xl bg-red-700 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-800"
           >
             Devis
           </Link>
@@ -87,7 +77,7 @@ export function Header() {
           {/* Burger mobile */}
           <button
             onClick={() => setOpen((v) => !v)}
-            className="ml-1 flex h-9 w-9 items-center justify-center rounded-lg text-slate-700 hover:bg-slate-100 lg:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-700 hover:bg-slate-100 lg:hidden"
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={open}
           >
