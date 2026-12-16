@@ -105,7 +105,7 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         model: "claude-haiku-5-5",
-        max_tokens: 700,
+        max_tokens: 2048,
         system: SYSTEM_PROMPT,
         messages: apiMessages,
       }),
@@ -121,7 +121,30 @@ export async function POST(request: Request) {
     }
 
     const data = await anthropicRes.json();
-    const reply = data?.content?.[0]?.text ?? "Je n'ai pas pu générer de réponse. Contactez-nous au 01 89 62 94 92.";
+
+    // La réponse peut contenir plusieurs blocs (ex. "thinking" avant le texte) :
+    // on ne lit pas content[0] à l'aveugle, on assemble les blocs de type "text".
+    const contentBlocks: Array<{ type?: string; text?: string }> = Array.isArray(data?.content)
+      ? data.content
+      : [];
+    const replyText = contentBlocks
+      .filter((b) => b?.type === "text" && typeof b.text === "string")
+      .map((b) => b.text as string)
+      .join("\n")
+      .trim();
+
+    if (!replyText) {
+      console.error(
+        "[Chat] Réponse sans bloc texte — stop_reason:",
+        data?.stop_reason,
+        "types:",
+        contentBlocks.map((b) => b?.type).join(",")
+      );
+    }
+
+    const reply =
+      replyText ||
+      "Je n'ai pas pu générer de réponse. Contactez-nous au 01 89 62 94 92.";
 
     // ── Capture de lead chatbot ──────────────────────────────────────────────
     // Détecter un email dans les messages utilisateur
