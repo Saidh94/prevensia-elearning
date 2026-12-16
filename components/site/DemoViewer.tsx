@@ -3,7 +3,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { BFPrice } from "@/components/site/BFPrice";
 
 export type DemoChapter = {
   id: string;
@@ -220,7 +219,7 @@ export function DemoViewer({
               </div>
 
               <p className="text-3xl font-black text-slate-900">
-                <BFPrice original={priceOriginal} unit="€ HT" />
+                {priceOriginal} € HT
               </p>
 
               <div className="mt-6 flex flex-col gap-3">

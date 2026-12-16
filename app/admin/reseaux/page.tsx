@@ -198,7 +198,7 @@ export default async function AdminReseauxPage() {
           <h2 className="text-xl font-bold text-slate-900">Planning des thèmes IA</h2>
           <p className="mt-1 text-sm text-slate-500">6 thèmes en rotation — un nouveau chaque semaine automatiquement.</p>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {["ATEX", "SSIAP1", "Habilitation électrique", "SST", "CPF & Qualiopi", "Sprinkler & SSI"].map((theme, i) => (
+            {["ATEX", "Habilitation électrique H0B0", "Sprinkler & SSI", "Coordination SSI", "Financement OPCO"].map((theme, i) => (
               <div key={theme} className="flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50 px-4 py-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-600">
                   {i + 1}

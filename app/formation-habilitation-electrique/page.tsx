@@ -9,20 +9,19 @@ export const metadata = {
   alternates: { canonical: "https://prevensia-formation.fr/formation-habilitation-electrique" },
   title: "Formation Habilitation Électrique NF C 18-510 + A2 | PREVENSIA",
   description:
-    "Habilitation électrique NF C 18-510 (version consolidée + A2) : H0B0 / H0V, BS / BE Manœuvre. E-learning encadré, achat direct. Formations sur devis pour symboles BT et HTA. Qualiopi. Île-de-France. Devis 48h.",
+    "Habilitation électrique NF C 18-510 (version consolidée + A2) : H0B0 / H0V. E-learning encadré, achat direct. Île-de-France. Devis 48h.",
   openGraph: {
-    title: "Formation Habilitation Électrique — H0B0, BS / BE Manœuvre | PREVENSIA",
+    title: "Formation Habilitation Électrique — H0B0 / H0V | PREVENSIA",
     description:
-      "Formation habilitation électrique NF C 18-510 : H0B0/H0V, BS/BE Manœuvre en e-learning encadré. Symboles BT et HTA sur devis. Qualiopi. Devis 48h.",
+      "Formation habilitation électrique NF C 18-510 : H0B0/H0V en e-learning encadré. Devis 48h.",
     url: "https://prevensia-formation.fr/formation-habilitation-electrique",
   },
   keywords: [
     "formation habilitation électrique",
     "habilitation électrique NF C 18-510",
     "formation H0B0",
-    "formation BS BE manœuvre",
     "formation habilitation électrique sur devis",
-    "organisme formation habilitation électrique Qualiopi",
+    "organisme formation habilitation électrique",
     "habilitation électrique e-learning",
   ],
 };
@@ -31,7 +30,7 @@ const pointsForts = [
   "Offres séparées par symbole et par rôle visé",
   "Logique alignée sur la NF C 18-510 et le Code du travail",
   "La formation prépare, l'employeur délivre l'habilitation",
-  "Achat direct uniquement pour H0B0 / H0V et BS / BE Manœuvre encadrés",
+  "Achat direct pour H0B0 / H0V encadré",
   "Symboles BT et HTA sur devis — e-learning inclus avec la formation encadrée",
   "Progression pédagogique claire avec quiz, visio ou présentiel",
 ];
@@ -40,14 +39,14 @@ const formats = [
   {
     title: "E-learning encadré",
     description:
-      "Format disponible en achat direct pour H0B0 / H0V et BS / BE Manœuvre, avec entretien, visio ou classe virtuelle selon le parcours. Pour les autres symboles, l'e-learning accompagne la formation encadrée.",
+      "Format disponible en achat direct pour H0B0 / H0V, avec entretien de validation en visio.",
     ctaLabel: "Accéder à l'espace apprenant",
     href: "/elearning",
   },
   {
     title: "Présentiel ou visio selon le symbole",
     description:
-      "H0B0 / H0V reste sur un format e-learning avec entretien. BS / BE Manœuvre ajoute une classe virtuelle ou une session entreprise. Les symboles électriciens BT et HTA sont proposés sur devis, avec accès e-learning inclus pour préparer et réviser.",
+      "H0B0 / H0V est proposé en e-learning avec entretien de validation. Un format intra-entreprise est disponible sur devis.",
     ctaLabel: "Voir le planning présentiel",
     href: "/planning",
   },
@@ -72,7 +71,7 @@ const engagementCards = [
   },
   {
     title: "Accès e-learning",
-    text: "L'espace e-learning accueille les parcours H0B0 / BS-BE payants et les supports inclus pour les apprenants inscrits aux formations encadrées.",
+    text: "L'espace e-learning accueille le parcours H0B0 payant et les supports inclus pour les apprenants inscrits aux formations encadrées.",
     href: "/elearning",
     label: "Espace apprenant",
     style:
@@ -106,7 +105,7 @@ const faqItemsHabilitation = [
   {
     question: "Quel symbole choisir pour mes équipes ?",
     answer:
-      "H0B0/H0V pour les non-électriciens évoluant en environnement électrique. BS/BE Manœuvre pour les interventions élémentaires et manœuvres simples. Les symboles électriciens BT (exécutants, chargés de travaux, dépannage, consignation) et HTA sont disponibles sur devis. Notre équipe vous oriente selon les postes réels de vos collaborateurs.",
+      "H0B0/H0V pour les non-électriciens évoluant en environnement électrique. Notre équipe vous oriente selon les postes réels de vos collaborateurs.",
   },
   {
     question: "Quelle est la durée de validité d'une habilitation électrique ?",
@@ -141,8 +140,8 @@ export default function FormationHabilitationElectriquePage() {
       />
       <FaqJsonLd items={faqItemsHabilitation} />
       <CourseJsonLd
-        name="Formation habilitation électrique (H0B0, BS / BE Manœuvre)"
-        description="Formations habilitation électrique conformes NF C 18-510 : H0B0/H0V, BS / BE Manœuvre en e-learning encadré. Symboles électriciens BT et HTA sur devis. E-learning, classes virtuelles et présentiel."
+        name="Formation habilitation électrique (H0B0 / H0V)"
+        description="Formations habilitation électrique conformes NF C 18-510 : H0B0/H0V en e-learning encadré avec entretien de validation."
         courseCode="HABILITATION-ELEC"
         url="/formation-habilitation-electrique"
         timeRequired="P1D"
@@ -184,9 +183,8 @@ export default function FormationHabilitationElectriquePage() {
             <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-200">
               PREVENSIA FORMATION propose une offre en habilitation électrique
               pensée pour les particuliers, les salariés et les entreprises :
-              parcours H0B0 / H0V et BS / BE Manœuvre accessibles en e-learning
-              encadré avec achat direct, et parcours électriciens BT ou HTA
-              disponibles sur devis avec accès e-learning inclus.
+              parcours H0B0 / H0V accessible en e-learning
+              encadré avec achat direct, et format intra-entreprise sur devis.
             </p>
 
             <p className="mt-4 max-w-4xl text-lg leading-8 text-slate-300">
@@ -280,10 +278,8 @@ export default function FormationHabilitationElectriquePage() {
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-slate-300">
-              Vous avez déjà identifié un parcours H0B0 / H0V ou BS / BE Manœuvre
-              ouvert à l&apos;achat direct ? Passez à l&apos;inscription. Pour les symboles
-              électriciens BT, HTA, le recyclage ou un format entreprise, faites
-              une demande de devis — l&apos;accès e-learning est inclus dans l&apos;offre.
+              Vous souhaitez inscrire un salarié au parcours H0B0 / H0V ? Passez à l&apos;inscription. Pour le recyclage ou un format entreprise, faites
+              une demande de devis.
             </p>
 
             <div className="mt-8 flex flex-col gap-3">
@@ -550,12 +546,8 @@ export default function FormationHabilitationElectriquePage() {
               </summary>
               <p className="mt-3 text-sm leading-7 text-slate-600">
                 H0B0 / H0V pour les non-électriciens évoluant en environnement
-                électrique. BS / BE Manœuvre pour les interventions
-                élémentaires et les manœuvres simples. B1 / B1V pour les
-                exécutants travaux. B2 / B2V pour les chargés de travaux.
-                BR pour le dépannage et les interventions générales. BC pour
-                la consignation. Notre équipe vous oriente sur devis selon les
-                postes réels de vos collaborateurs.
+                électrique. Notre équipe vous oriente selon les postes réels
+                de vos collaborateurs.
               </p>
             </details>
 
@@ -580,9 +572,7 @@ export default function FormationHabilitationElectriquePage() {
               </summary>
               <p className="mt-3 text-sm leading-7 text-slate-600">
                 Oui, dès lors qu’il est complété par un entretien de validation
-                avec le formateur (inclus dans notre formule). Pour les autres
-                symboles (B1, B2, BR, BC, BE), une séquence pratique encadrée
-                est obligatoire en plus du e-learning.
+                avec le formateur (inclus dans notre formule). L’habilitation est ensuite délivrée par l’employeur.
               </p>
             </details>
 

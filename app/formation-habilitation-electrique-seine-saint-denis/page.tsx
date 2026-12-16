@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Seine-Saint-Denis (93)",
   description:
-    "Formation habilitation électrique en Seine-Saint-Denis (93). Organisme Qualiopi basé à Paris. H0B0, BS/BE, B1/B2/BR/BC. Intra sur site. Devis 48h.",
+    "Formation habilitation électrique en Seine-Saint-Denis (93). Organisme de formation basé en Île-de-France. H0B0 / H0V. Intra sur site. Devis 48h.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-seine-saint-denis",
   },
@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: "L'e-learning est-il disponible sans déplacement pour les salariés du 93 ?",
     answer:
-      "Oui. Les parcours H0B0/H0V et BS/BE Manœuvre sont disponibles en e-learning avec classe virtuelle, sans déplacement nécessaire. Pour les symboles B1, B2, BR, BC, une partie encadrée en présentiel ou visio reste obligatoire.",
+      "Oui. Le parcours H0B0/H0V est disponible en e-learning avec entretien de validation en visio, sans déplacement nécessaire.",
   },
 ];
 
@@ -128,8 +128,6 @@ export default function FormationHabilitation93() {
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               { titre: "H0B0 / H0V", desc: "Non-électriciens évoluant en zone à risque électrique", href: "/formation-h0b0", prix: "190 € HT" },
-              { titre: "BS / BE Manœuvre", desc: "Interventions élémentaires et manœuvres d'exploitation", href: "/formation-bs-be-manoeuvre", prix: "350 € HT" },
-              { titre: "B1 / B2 / BR / BC", desc: "Électriciens BT : travaux, dépannage, consignation", href: "/formation-b1-b2-br-bc", prix: "790 € HT" },
             ].map((f) => (
               <Link key={f.titre} href={f.href} className="group rounded-2xl border border-slate-200 bg-white p-6 hover:border-red-200 hover:shadow-md transition-all">
                 <p className="text-xs font-semibold uppercase tracking-widest text-red-600">{f.prix} inter</p>
@@ -164,7 +162,7 @@ export default function FormationHabilitation93() {
       <section className="bg-slate-950 py-16 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold">Formation habilitation électrique en Seine-Saint-Denis</h2>
-          <p className="mt-4 text-lg text-slate-300">Organisme local Qualiopi · Devis sous 48h · Déplacement sur site</p>
+          <p className="mt-4 text-lg text-slate-300">Organisme local · Devis sous 48h · Déplacement sur site</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/demande-devis" className="rounded-xl bg-red-600 px-8 py-4 font-semibold hover:bg-red-700 transition-colors">
               Demander un devis

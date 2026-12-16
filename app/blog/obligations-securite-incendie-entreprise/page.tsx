@@ -262,7 +262,7 @@ export default function ArticleObligationsIncendiePage() {
       <section className="bg-slate-950 py-12 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl font-bold">Former vos équipes à la sécurité incendie</h2>
-          <p className="mt-3 text-slate-300">Exploitation SSI · Sprinkler · Intra-entreprise · Qualiopi</p>
+          <p className="mt-3 text-slate-300">Exploitation SSI · Sprinkler · Intra-entreprise</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/demande-devis?type=incendie" className="rounded-xl bg-red-600 px-6 py-3 font-semibold hover:bg-red-700 transition-colors">
               Demander un devis

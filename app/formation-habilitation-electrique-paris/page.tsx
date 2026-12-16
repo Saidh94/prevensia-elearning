@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Paris (75) — Intra & Inter",
   description:
-    "Formation habilitation électrique à Paris (75) et en petite couronne. Organisme Qualiopi basé à Paris. H0B0, BS/BE, B1/B2/BR/BC. Intra-entreprise sur site. Devis 48h.",
+    "Formation habilitation électrique à Paris (75) et en petite couronne. Organisme de formation basé en Île-de-France. H0B0 / H0V. Intra-entreprise sur site. Devis 48h.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-paris",
   },
@@ -78,7 +78,7 @@ export default function FormationHabilitationParis() {
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
             PREVENSIA FORMATION intervient dans vos locaux à Paris pour les formations
             intra-entreprise habilitation électrique. Formateur qualifié, déplacement
-            dans tous les arrondissements. H0B0, BS/BE Manœuvre, B1/B2/BR/BC.
+            dans tous les arrondissements. H0B0 / H0V.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -99,8 +99,6 @@ export default function FormationHabilitationParis() {
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               { titre: "H0B0 / H0V", desc: "Non-électriciens, caristes, maintenance mécanique, nettoyage", href: "/formation-h0b0", prix: "190 € HT" },
-              { titre: "BS / BE Manœuvre", desc: "Interventions élémentaires, remplacement fusibles, manœuvres", href: "/formation-bs-be-manoeuvre", prix: "350 € HT" },
-              { titre: "B1 / B2 / BR / BC", desc: "Électriciens BT : travaux, dépannage, consignation, vérification", href: "/formation-b1-b2-br-bc", prix: "790 € HT" },
             ].map((f) => (
               <Link key={f.titre} href={f.href} className="group rounded-2xl border border-slate-200 bg-slate-50 p-6 hover:border-red-200 hover:shadow-md transition-all">
                 <p className="text-xs font-semibold uppercase tracking-widest text-red-600">{f.prix} inter</p>

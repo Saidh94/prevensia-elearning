@@ -85,7 +85,7 @@ export function generateOgImage(config: OgImageConfig) {
               fontWeight: 600,
             }}
           >
-            PREVENSIA FORMATION · Qualiopi
+            PREVENSIA FORMATION
           </div>
         </div>
 

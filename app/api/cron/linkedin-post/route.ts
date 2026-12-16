@@ -65,36 +65,7 @@ Ne jamais inventer de normes hors APSAD R1.`,
   },
 ];
 
-// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-// BLACK FRIDAY 2026 : 20 novembre → 4 décembre 2026
-// Toutes les publications pendant cette période utilisent ce thème
-// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-const BLACK_FRIDAY_THEME = {
-  formation: "Black Friday e-learning",
-  prompt: `Rédige un post LinkedIn percutant en français pour PREVENSIA FORMATION annonçant une offre BLACK FRIDAY : -25% sur 2 formations e-learning du 20 novembre au 4 décembre 2026.
-
-Formations concernées UNIQUEMENT (ne pas en inventer d'autres) :
-- H0B0 / H0V (habilitation électrique non-électriciens) : 190 € HT → 143 € HT
-- ATEX NIV 0 (sensibilisation atmosphères explosives) : 129 € HT → 97 € HT
-
-Réduction automatique appliquée à la commande sur https://prevensia-formation.fr/elearning — pas de code promo à saisir.
-
-Format : accroche choc en 1-2 lignes avec le -25%, corps 2-3 paragraphes courts (valeur des formations + urgence de l'offre), CTA vers https://prevensia-formation.fr/elearning, 5 hashtags.
-Ton : dynamique, urgent, professionnel. ~200-250 mots. Commence par 🖤 ou ⚡.
-Ne pas mentionner ATEX NIV 1, ATEX NIV 2, Sprinkler, SSI ou Coordination SSI dans ce post — ils ne sont pas en promotion.`,
-};
-
-const BF_START = new Date("2026-11-20T00:00:00Z").getTime();
-const BF_END   = new Date("2026-12-05T00:00:00Z").getTime(); // 4 déc. inclus
-
-function isBlackFridayPeriod(): boolean {
-  const now = Date.now();
-  return now >= BF_START && now < BF_END;
-}
-
 function getThemeForWeek(slot: number): typeof THEMES_LINKEDIN[0] {
-  // Pendant le Black Friday, tous les posts parlent de l'offre
-  if (isBlackFridayPeriod()) return BLACK_FRIDAY_THEME;
   // slot 1 = lundi, slot 2 = jeudi (thème décalé de 3 positions)
   const weekIndex = Math.floor(Date.now() / (7 * 24 * 60 * 60 * 1000));
   const offset = slot === 2 ? 3 : 0;

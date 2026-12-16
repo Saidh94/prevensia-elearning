@@ -1,8 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { BF_START, BF_END } from "@/lib/blackfriday";
 
 type Formation = {
   id: string;
@@ -32,8 +31,6 @@ const FORMATIONS: Formation[] = [
 ];
 
 const CATEGORIES = Array.from(new Set(FORMATIONS.map((f) => f.category)));
-// Formations éligibles Black Friday (−25 %)
-const BF_ELIGIBLE_IDS = new Set(["h0b0", "atex-n0"]);
 
 type AccountType = "entreprise" | "particulier";
 
@@ -50,16 +47,12 @@ export default function DemandeDevisPage() {
   const [loading, setLoading] = useState(false);
   const [sent, setSent] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
-  const [bfActive, setBfActive] = useState(false);
-  useEffect(() => { (async () => { setBfActive(Date.now() >= BF_START && Date.now() < BF_END); })(); }, []);
 
   const selectedFormations = FORMATIONS.filter((f) => selected.has(f.id));
   const fixedItems = selectedFormations.filter((f) => f.priceHT !== null);
   const quoteItems = selectedFormations.filter((f) => f.priceHT === null);
   const totalHT = fixedItems.reduce((sum, f) => {
-    const unitPrice = bfActive && BF_ELIGIBLE_IDS.has(f.id)
-      ? Math.round(f.priceHT! * 0.75)
-      : f.priceHT!;
+    const unitPrice = f.priceHT!;
     return sum + (unitPrice * (f.perPerson ? participants : 1));
   }, 0);
   const hasQuote = quoteItems.length > 0;
@@ -337,15 +330,7 @@ export default function DemandeDevisPage() {
                             </div>
                             <span className="text-sm font-semibold text-slate-700 shrink-0">
                               {formation.priceHT !== null
-                                ? (bfActive && BF_ELIGIBLE_IDS.has(formation.id)
-                                  ? (
-                                    <span style={{ display: "inline-flex", alignItems: "baseline", gap: "5px", flexWrap: "wrap" }}>
-                                      <span style={{ textDecoration: "line-through", color: "#94a3b8", fontWeight: 500, fontSize: "0.85em" }}>{formation.priceHT}&nbsp;€&nbsp;HT</span>
-                                      <span style={{ color: "#cc1a1a", fontWeight: 800 }}>{Math.round(formation.priceHT * 0.75)}&nbsp;€&nbsp;HT</span>
-                                      <span style={{ background: "#cc1a1a", color: "#fff", fontWeight: 700, fontSize: "0.68em", padding: "1px 5px", borderRadius: "3px" }}>−25&nbsp;%</span>
-                                    </span>
-                                  )
-                                  : `${formation.priceHT} € HT/pers.`)
+                                ? `${formation.priceHT} € HT/pers.`
                                 : "Sur devis"}
                             </span>
                           </label>
@@ -385,7 +370,7 @@ export default function DemandeDevisPage() {
                   <div className="space-y-3 mb-4">
                     {selectedFormations.map((f) => {
                       const unitPrice = f.priceHT !== null
-                        ? (bfActive && BF_ELIGIBLE_IDS.has(f.id) ? Math.round(f.priceHT * 0.75) : f.priceHT)
+                        ? f.priceHT
                         : null;
                       const lineTotal =
                         unitPrice !== null

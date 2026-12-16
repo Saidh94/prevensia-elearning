@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Île-de-France — Présentiel & Intra | PREVENSIA",
   description:
-    "Formation habilitation électrique en Île-de-France : présentiel, intra-entreprise et e-learning. Organisme de formation basé à Paris. H0B0, BS/BE, B1, B2, BR, BC. Devis rapide.",
+    "Formation habilitation électrique en Île-de-France : présentiel, intra-entreprise et e-learning. Organisme de formation basé en Île-de-France. H0B0 / H0V. Devis rapide.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-ile-de-france",
   },
@@ -86,7 +86,7 @@ export default function FormationHabilitationIleDeFrancePage() {
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
-            Organisme de formation Qualiopi basé à Paris, PREVENSIA FORMATION
+            Organisme de formation basé à Noisy-le-Grand (93), PREVENSIA FORMATION
             accompagne les entreprises d&apos;Île-de-France dans leurs obligations réglementaires
             en habilitation électrique. Présentiel sur site, visio ou e-learning selon votre organisation.
           </p>
@@ -131,8 +131,6 @@ export default function FormationHabilitationIleDeFrancePage() {
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               { titre: "H0B0 / H0V", desc: "Non-électriciens : caristes, nettoyage, maintenance mécanique", href: "/formation-h0b0", prix: "190 € HT" },
-              { titre: "BS / BE Manœuvre", desc: "Interventions élémentaires et manœuvres d'exploitation", href: "/formation-bs-be-manoeuvre", prix: "350 € HT" },
-              { titre: "B1 / B2 / BR / BC", desc: "Électriciens BT : travaux, dépannage, consignation, vérification", href: "/formation-b1-b2-br-bc", prix: "790 € HT" },
             ].map((f) => (
               <Link key={f.titre} href={f.href} className="group rounded-2xl border border-slate-200 bg-white p-6 hover:border-red-200 hover:shadow-md transition-all">
                 <p className="text-xs font-semibold uppercase tracking-widest text-red-600">{f.prix} inter</p>

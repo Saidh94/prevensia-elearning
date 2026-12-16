@@ -19,7 +19,7 @@ async function genererEmailQualification(lead: {
   const formation = lead.formation_interest ?? "une formation securite incendie";
 
   const prompt = [
-    "Tu es Said Hachiba, directeur de PREVENSIA FORMATION (organisme Qualiopi, securite incendie, Paris).",
+    "Tu es Said Hachiba, directeur de PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand, Île-de-France).",
     "Tu rediges un email de premier contact commercial, naturel et humain, pour qualifier un prospect.",
     "",
     `Prenom : ${prenom || "inconnu"} / Nom : ${nom || "inconnu"} / Formation : ${formation}`,

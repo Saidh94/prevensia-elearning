@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Planning des formations",
   description:
-    "Consultez le calendrier des sessions de formation PREVENSIA : habilitations électriques, ATEX, SSI, sécurité incendie, SST. Choisissez votre date et réservez votre place.",
+    "Consultez le calendrier des sessions de formation PREVENSIA : habilitation H0B0, ATEX, Exploitation SSI, Sprinkler, Coordination SSI. Choisissez votre date et réservez votre place.",
   alternates: {
     canonical: "https://prevensia-formation.fr/planning",
   },

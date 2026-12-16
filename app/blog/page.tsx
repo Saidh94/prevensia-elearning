@@ -48,15 +48,6 @@ const articles = [
     categorie: "Réglementation",
   },
   {
-    slug: "formation-sst-entreprise-obligations",
-    titre: "Formation SST en entreprise : obligations et organisation",
-    description:
-      "Combien de SST faut-il dans une entreprise ? La formation est-elle obligatoire ? Qui finance ? Guide des obligations employeur en matière de secourisme au travail.",
-    date: "2025-05-29",
-    duree: "5 min",
-    categorie: "Guide pratique",
-  },
-  {
     slug: "obligations-securite-incendie-entreprise",
     titre: "Obligations sécurité incendie en entreprise",
     description:
@@ -133,7 +124,7 @@ export default function BlogPage() {
       <section className="bg-slate-950 py-12 text-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl font-bold">Besoin d&apos;une formation habilitation électrique ?</h2>
-          <p className="mt-3 text-slate-300">Devis intra sous 48h · Qualiopi · Île-de-France et toute la France</p>
+          <p className="mt-3 text-slate-300">Devis intra sous 48h · Île-de-France et toute la France</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/demande-devis" className="rounded-xl bg-red-600 px-6 py-3 font-semibold hover:bg-red-700 transition-colors">
               Demander un devis

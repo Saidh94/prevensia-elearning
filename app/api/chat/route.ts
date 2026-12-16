@@ -21,9 +21,8 @@ const SYSTEM_PROMPT = `Tu es l'assistant commercial de PREVENSIA FORMATION — o
 
 ### HABILITATION ÉLECTRIQUE — NF C 18-510 + A2
 - H0B0 / H0V (non-électriciens) : e-learning + entretien formateur — **190 € HT**. Recyclage disponible même format.
-- BS / BE Manœuvre : e-learning + classe virtuelle — **350 € HT**.
-- Symboles BT électriciens (B1, B2, BR, BC, BE) et HTA : sur devis uniquement — format présentiel ou mixte selon symbole.
-- Achat direct H0B0 et BS/BE sur prevensia-formation.fr/elearning
+- Autres symboles d'habilitation (BS/BE, B1, B2, BR, BC, HTA) : ne font plus partie du catalogue — orienter vers le contact humain pour un besoin spécifique.
+- Achat direct H0B0 sur prevensia-formation.fr/elearning
 
 ### ATEX — Atmosphères Explosives (Directive 99/92/CE)
 - NIV 0 Sensibilisation : e-learning 3h à 4h + entretien 30 min — **129 € HT**. Achat direct sur /elearning.
@@ -48,11 +47,6 @@ const SYSTEM_PROMPT = `Tu es l'assistant commercial de PREVENSIA FORMATION — o
 - **1 790 € HT / apprenant** (inter-entreprise, Noisy-le-Grand). Intra sur devis.
 - ⚠️ Ce n'est PAS une formation sur l'exploitation ou la maintenance d'un SSI existant (→ voir Exploitation SSI pour cela).
 
-## Offre Black Friday — du 20 novembre au 4 décembre 2026
-- H0B0 / H0V : ~~190 €~~ **143 € HT** (−25 %, réduction automatique à la commande)
-- ATEX NIV 0 : ~~129 €~~ **97 € HT** (−25 %, réduction automatique à la commande)
-- Si la période est active, mentionne-le naturellement : "Jusqu'au 4 décembre, profitez de −25 % sur H0B0 et ATEX NIV 0 — tarifs réduits appliqués automatiquement."
-
 ## Guide de conversion
 - Visiteur hésite entre formations → pose une question sur le rôle, le secteur ou le symbole visé pour l'orienter.
 - Besoin individuel H0B0 ou ATEX NIV 0 → oriente vers prevensia-formation.fr/elearning pour achat direct.
@@ -62,7 +56,7 @@ const SYSTEM_PROMPT = `Tu es l'assistant commercial de PREVENSIA FORMATION — o
 
 ## À ne JAMAIS dire ou proposer
 - Ne jamais dire que la Coordination SSI est "adaptée à votre site installé" : elle concerne la CONCEPTION d'un SSI neuf, pas son exploitation.
-- Ne jamais proposer SST, MAC SST, extincteurs, guide-file, EPI, SSIAP1 réglementaire : PREVENSIA ne les propose plus.
+- Ne jamais proposer SST, MAC SST, extincteurs, guide-file, EPI (équipier), SSIAP1, BS/BE, B1/B2/BR/BC : PREVENSIA ne les propose plus.
 - Ne jamais citer APAVE ni le guide AFNOR N0366.`;
 
 type Message = {
@@ -151,7 +145,6 @@ export async function POST(request: Request) {
           "coordination ssi": "Coordination SSI (CSSI)",
           "exploitation ssi": "Exploitation SSI", "exploiter ssi": "Exploitation SSI",
           "exploitation sprinkler": "Exploitation Sprinkler", "sprinkler": "Exploitation Sprinkler",
-          "bs be": "BS/BE Manœuvre", "bs/be": "BS/BE Manœuvre",
           "h0b0": "H0B0/H0V", "h0v": "H0B0/H0V", "h0": "H0B0/H0V",
           "ssi": "SSI",
         };

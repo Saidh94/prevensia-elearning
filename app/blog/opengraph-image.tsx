@@ -9,7 +9,7 @@ export default function OGImage() {
   return generateOgImage({
     title: "Blog Sécurité & Prévention",
     subtitle:
-      "Guides pratiques, obligations réglementaires et conseils sur l'habilitation électrique, le SST et la sécurité incendie.",
+      "Guides pratiques, obligations réglementaires et conseils sur l'habilitation électrique, l'ATEX et la sécurité incendie (SSI, sprinkler).",
     badge: "Blog",
     accent: "#dc2626",
   });

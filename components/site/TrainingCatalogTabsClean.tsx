@@ -157,28 +157,6 @@ const tableRowsByTab: Record<TabKey, TableRow[]> = {
       badge: "ATEX",
     },
   ],
-  sst: [
-    {
-      title: "SST initial",
-      duration: "2 jours",
-      price: "240 EUR HT",
-      group: "À partir de 1 190 EUR HT",
-      participants: "4 à 10",
-      ctaHref: "/formation-sst",
-      ctaLabel: "Voir la formation",
-      badge: "SST",
-    },
-    {
-      title: "MAC SST",
-      duration: "1 jour",
-      price: "130 EUR HT",
-      group: "À partir de 690 EUR HT",
-      participants: "4 à 10",
-      ctaHref: "/formation-sst",
-      ctaLabel: "Voir la formation",
-      badge: "SST",
-    },
-  ],
 };
 
 // ─── Données par métier ───────────────────────────────────────────────────────

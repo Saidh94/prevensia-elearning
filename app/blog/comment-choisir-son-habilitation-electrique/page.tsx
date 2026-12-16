@@ -58,7 +58,7 @@ const symboles = [
     public: "Techniciens de maintenance, agents d'exploitation",
     travaux: "Remplacement de fusibles, manœuvres d'exploitation simples.",
     prix: "350 € HT",
-    href: "/formation-bs-be-manoeuvre",
+    href: "/formation-habilitation-electrique",
     color: "bg-amber-600",
   },
   {
@@ -67,7 +67,7 @@ const symboles = [
     public: "Électriciens, techniciens de maintenance électrique",
     travaux: "Travaux hors tension (B1) ou au voisinage (B1V), sous autorité B2.",
     prix: "790 € HT",
-    href: "/formation-b1-b2-br-bc",
+    href: "/formation-habilitation-electrique",
     color: "bg-red-600",
   },
   {
@@ -76,7 +76,7 @@ const symboles = [
     public: "Chef d'équipe électrique, responsable technique",
     travaux: "Dirige les exécutants B1, délivre les documents de chantier.",
     prix: "790 € HT",
-    href: "/formation-b1-b2-br-bc",
+    href: "/formation-habilitation-electrique",
     color: "bg-red-700",
   },
   {
@@ -85,7 +85,7 @@ const symboles = [
     public: "Électricien polyvalent, dépanneur, technicien SAV",
     travaux: "Dépannage, connexions, mesurages sur installation en exploitation.",
     prix: "790 € HT",
-    href: "/formation-b1-b2-br-bc",
+    href: "/formation-habilitation-electrique",
     color: "bg-red-800",
   },
   {
@@ -94,7 +94,7 @@ const symboles = [
     public: "Responsable électrique, chef de quart",
     travaux: "Mise hors tension et mise en sécurité des installations avant travaux.",
     prix: "790 € HT",
-    href: "/formation-b1-b2-br-bc",
+    href: "/formation-habilitation-electrique",
     color: "bg-slate-900",
   },
 ];

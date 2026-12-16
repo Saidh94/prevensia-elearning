@@ -141,7 +141,7 @@ Voici des extraits de sites officiels (INRS, Service-Public) collectés automati
 ${contenuSources}
 
 MISSION :
-1. Identifie s'il existe UNE nouveauté réglementaire, législative ou normative pertinente pour un organisme de formation spécialisé en : sécurité incendie (SSI, sprinkler, SSIAP, ERP), habilitation électrique (NF C 18-510), ATEX, SST.
+1. Identifie s'il existe UNE nouveauté réglementaire, législative ou normative pertinente pour un organisme de formation spécialisé en : sécurité incendie (SSI, sprinkler, ERP), habilitation électrique (NF C 18-510), ATEX.
 2. Si oui : résume le sujet en 2-3 phrases claires.
 3. Si non (ou contenu trop générique) : réponds uniquement "RIEN_DE_PERTINENT".
 
@@ -193,7 +193,7 @@ Réponds en JSON :
     const titreArticle = `Veille réglementaire — ${analyse.sujet}`;
     const slug = generateSlug(titreArticle) + "-" + Date.now().toString(36);
 
-    const articlePrompt = `Tu es rédacteur expert pour PREVENSIA FORMATION (organisme Qualiopi, Paris 11e, formations sécurité incendie et habilitation électrique).
+    const articlePrompt = `Tu es rédacteur expert pour PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand, exploitation SSI, sprinkler, ATEX et habilitation électrique H0B0).
 
 Rédige un article de blog de veille réglementaire de 600-800 mots en Markdown sur :
 Sujet : "${analyse.sujet}"

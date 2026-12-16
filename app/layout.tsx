@@ -4,7 +4,6 @@ import ChatWidget from "@/components/site/ChatWidget";
 import CookieBanner from "@/components/site/CookieBanner";
 import BackToTop from "@/components/site/BackToTop";
 import { Footer } from "@/components/site/Footer";
-import { BlackFridayBanner } from "@/components/site/BlackFridayBanner";
 import { COMPANY } from "@/lib/company";
 
 const SITE_URL = "https://prevensia-formation.fr";
@@ -28,7 +27,6 @@ export const metadata: Metadata = {
     "SSI système sécurité incendie",
     "formation sprinkler",
     "coordinateur SSI CSSI",
-    "Qualiopi",
     "e-learning habilitation électrique",
     "formation habilitation électrique Île-de-France",
     "formation habilitation électrique Paris",
@@ -152,7 +150,6 @@ export default function RootLayout({
             __html: JSON.stringify(organizationJsonLd),
           }}
         />
-        <BlackFridayBanner />
         {children}
         <Footer />
         <BackToTop />

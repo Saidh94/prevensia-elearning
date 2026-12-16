@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "PREVENSIA FORMATION — Habilitation électrique, sécurité incendie, SST";
+export const alt = "PREVENSIA FORMATION — Habilitation électrique, ATEX, SSI, Sprinkler";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -33,7 +33,7 @@ export default function OGImage() {
           }}
         />
 
-        {/* Badge Qualiopi */}
+        {/* Badge */}
         <div
           style={{
             display: "flex",
@@ -54,7 +54,7 @@ export default function OGImage() {
               textTransform: "uppercase",
             }}
           >
-            Qualiopi
+            Organisme de formation
           </div>
           <div
             style={{
@@ -95,7 +95,7 @@ export default function OGImage() {
             maxWidth: 800,
           }}
         >
-          Habilitation électrique · Sécurité incendie · SST · SSI · Sprinkler
+          Habilitation électrique · ATEX · SSI · Sprinkler · Coordination SSI
         </div>
 
         {/* Ligne de séparation + URL */}

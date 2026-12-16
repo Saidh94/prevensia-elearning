@@ -465,7 +465,7 @@ export default async function EmployeurDashboardPage() {
             <Link href="/formation-habilitation-electrique" className="rounded-[1.5rem] border border-white/10 bg-white/5 p-5 transition hover:bg-white/10">
               <p className="text-xs font-semibold uppercase tracking-[0.15em] text-red-200">Catalogue</p>
               <p className="mt-2 text-base font-semibold">Détail des parcours</p>
-              <p className="mt-1.5 text-xs leading-5 text-slate-400">H0B0 / H0V · BS/BE · B1 à BC · SST · Incendie…</p>
+              <p className="mt-1.5 text-xs leading-5 text-slate-400">H0B0 / H0V · ATEX · SSI · Sprinkler · Coordination SSI</p>
             </Link>
             <Link href="/reservation-formation?audience=group" className="rounded-[1.5rem] border border-white/10 bg-white/5 p-5 transition hover:bg-white/10">
               <p className="text-xs font-semibold uppercase tracking-[0.15em] text-red-200">Planning groupe</p>

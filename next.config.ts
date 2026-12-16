@@ -41,9 +41,32 @@ const nextConfig: NextConfig = {
         destination: "/demande-devis",
         permanent: true,
       },
+      // Formations retirées du catalogue → redirections permanentes vers le plus proche
+      {
+        source: "/formation-sst",
+        destination: "/demande-devis",
+        permanent: true,
+      },
+      {
+        source: "/formation-ssiap1",
+        destination: "/formation-ssi",
+        permanent: true,
+      },
       {
         source: "/formation-recyclage-ssiap1",
-        destination: "/formation-securite-incendie",
+        destination: "/formation-ssi",
+        permanent: true,
+      },
+      {
+        source: "/formation-securite-incendie",
+        destination: "/formation-ssi",
+        permanent: true,
+      },
+      { source: "/formation-bs-be-manoeuvre", destination: "/formation-habilitation-electrique", permanent: true },
+      { source: "/formation-b1-b2-br-bc", destination: "/formation-habilitation-electrique", permanent: true },
+      {
+        source: "/blog/formation-sst-entreprise-obligations",
+        destination: "/blog",
         permanent: true,
       },
       {
