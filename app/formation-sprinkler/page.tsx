@@ -110,24 +110,24 @@ export default function FormationSprinkler() {
       />
 
       {/* Hero */}
-      <section className="bg-slate-950 text-white">
+      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white text-slate-900">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-400">
-            <Link href="/" className="hover:text-white">Accueil</Link>
+          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-500">
+            <Link href="/" className="hover:text-slate-900">Accueil</Link>
             <span className="mx-2">›</span>
-            <span className="text-white">Formation sprinkler</span>
+            <span className="text-slate-900">Formation sprinkler</span>
           </nav>
 
-          <p className="inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.2em] text-cyan-300">
+          <p className="inline-flex rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-800">
             Exploitation sprinkler · EN 12845 / APSAD R1
           </p>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Formation{" "}
-            <span className="text-cyan-400">Exploitation Sprinkler</span>
+            <span className="text-cyan-700">Exploitation Sprinkler</span>
           </h1>
 
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
             PREVENSIA FORMATION accompagne les exploitants, responsables techniques,
             responsables sécurité et gestionnaires de sites équipés d&apos;installations
             sprinkler. La formation est encadrée en présentiel sur 1 ou 2 jours.
@@ -146,13 +146,13 @@ export default function FormationSprinkler() {
             </Link>
             <Link
               href="/elearning"
-              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
+              className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 hover:bg-slate-50 transition-colors"
             >
               Accéder à l&apos;e-learning
             </Link>
           </div>
 
-          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
+          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-600">
             <span>✓ EN 12845</span>
             <span>✓ APSAD R1</span>
             <span>✓ NFPA 13</span>
@@ -160,7 +160,7 @@ export default function FormationSprinkler() {
             <span>✓ Attestation de formation</span>
           </div>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-green-400/30 bg-green-400/10 px-4 py-2 text-sm font-medium text-green-300">
+          <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-green-200 bg-green-50 px-4 py-2 text-sm font-medium text-green-800">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
             Finançable OPCO · Prise en charge jusqu&apos;à 100 %
           </div>

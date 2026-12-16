@@ -151,24 +151,24 @@ export default function FormationCoordinateurSSI() {
       />
 
       {/* Hero */}
-      <section className="bg-slate-950 text-white">
+      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white text-slate-900">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-400">
-            <Link href="/" className="hover:text-white">Accueil</Link>
+          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-500">
+            <Link href="/" className="hover:text-slate-900">Accueil</Link>
             <span className="mx-2">›</span>
-            <span className="text-white">Formation Coordinateur SSI</span>
+            <span className="text-slate-900">Formation Coordinateur SSI</span>
           </nav>
 
-          <p className="inline-flex rounded-full border border-orange-400/30 bg-orange-400/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.2em] text-orange-300">
+          <p className="inline-flex rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-orange-800">
             Principalement en salle · NF S 61-931 / 932 · ERP · IGH · ICPE
           </p>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Formation{" "}
-            <span className="text-orange-400">Coordinateur SSI</span>
+            <span className="text-orange-700">Coordinateur SSI</span>
           </h1>
 
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
             Formation à la <strong className="text-white">conception et à la coordination</strong>{" "}d&apos;un Système de Sécurité Incendie —
             dispensée principalement en salle, sur dossiers réels. Cadre réglementaire ERP (arrêté du 25 juin 1980, MS 53 à MS 60),
             IGH (arrêté du 30 décembre 2011), CCH, Code du travail, normes NF S 61-931 et NF S 61-932.
@@ -192,13 +192,13 @@ export default function FormationCoordinateurSSI() {
             </Link>
             <Link
               href="/elearning"
-              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
+              className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 hover:bg-slate-50 transition-colors"
             >
               Accéder à l&apos;e-learning
             </Link>
           </div>
 
-          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
+          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-600">
             <span>✓ NF S 61-931 / 932</span>
             <span>✓ ERP (MS 53-60) / IGH / ICPE</span>
             <span>✓ Arrêté 25/06/1980 · Arrêté 30/12/2011 · CCH</span>

@@ -225,15 +225,24 @@ export default function Home() {
             </div>
 
             <div className="relative">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-xl">
-                <Image
-                  src="/images/hero-prevensia.jpg"
-                  alt="Formation sécurité professionnelle PREVENSIA"
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 520px"
-                  className="object-cover"
-                />
+              <div className="grid grid-cols-2 gap-3 rounded-3xl border border-slate-200 bg-white p-3 shadow-xl">
+                {[
+                  { src: "/elearning/commun/habilitation-electrique-accueil.png", alt: "Habilitation électrique H0B0" },
+                  { src: "/elearning/commun/atex-accueil.png", alt: "ATEX atmosphères explosives" },
+                  { src: "/elearning/commun/ssi-accueil.png", alt: "Exploitation SSI" },
+                  { src: "/elearning/commun/sprinkler-accueil.png", alt: "Exploitation Sprinkler" },
+                ].map((img, i) => (
+                  <div key={img.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-slate-100">
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      priority={i < 2}
+                      sizes="(max-width: 1024px) 45vw, 250px"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                ))}
               </div>
               <div className="absolute -bottom-5 left-4 right-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-lg sm:left-auto sm:right-6 sm:w-72">
                 <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">Le plus demandé</p>

@@ -130,26 +130,26 @@ export default function FormationH0B0Page() {
       />
 
       {/* Hero */}
-      <section className="bg-slate-950 text-white">
+      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white text-slate-900">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-400">
-            <Link href="/" className="hover:text-white">Accueil</Link>
+          <nav aria-label="Fil d'Ariane" className="mb-6 text-sm text-slate-500">
+            <Link href="/" className="hover:text-slate-900">Accueil</Link>
             <span className="mx-2">›</span>
-            <Link href="/formation-habilitation-electrique" className="hover:text-white">Habilitation électrique</Link>
+            <Link href="/formation-habilitation-electrique" className="hover:text-slate-900">Habilitation électrique</Link>
             <span className="mx-2">›</span>
-            <span className="text-white">Formation H0B0 / H0V</span>
+            <span className="text-slate-900">Formation H0B0 / H0V</span>
           </nav>
 
-          <p className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.2em] text-red-100">
+          <p className="inline-flex rounded-full border border-red-100 bg-red-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-red-700">
             Habilitation électrique · NF C 18-510 + A1:2020 + A2:2023
           </p>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Formation habilitation électrique<br className="hidden lg:block" />{" "}
-            <span className="text-red-400">H0B0 / H0V</span>
+            <span className="text-red-700">H0B0 / H0V</span>
           </h1>
 
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
             Le symbole H0B0 permet à un salarié non-électricien d'évoluer en sécurité dans un
             environnement comportant un risque électrique. La formation PREVENSIA prépare à
             la partie théorique conforme à la norme NF C 18-510, avec entretien de validation inclus.
@@ -164,19 +164,19 @@ export default function FormationH0B0Page() {
             </Link>
             <Link
               href="/demo/h0b0"
-              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
+              className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 hover:bg-slate-50 transition-colors"
             >
               Démo e-learning gratuite
             </Link>
             <Link
               href="/demande-devis?type=h0b0"
-              className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 font-semibold text-white hover:bg-white/20 transition-colors"
+              className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 hover:bg-slate-50 transition-colors"
             >
               Devis intra-entreprise
             </Link>
           </div>
 
-          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
+          <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-600">
             <span>✓ Attestation de formation</span>
             <span>✓ Conforme NF C 18-510</span>
             <span>✓ Accès e-learning immédiat</span>
@@ -184,7 +184,7 @@ export default function FormationH0B0Page() {
             <span>✓ Intra-entreprise disponible</span>
           </div>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-green-400/30 bg-green-400/10 px-4 py-2 text-sm font-medium text-green-300">
+          <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-green-200 bg-green-50 px-4 py-2 text-sm font-medium text-green-800">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
             Finançable OPCO · Prise en charge jusqu&apos;à 100 %
           </div>
