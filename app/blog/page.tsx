@@ -56,15 +56,6 @@ const articles = [
     duree: "5 min",
     categorie: "Réglementation",
   },
-  {
-    slug: "formation-ssiap-securite-incendie",
-    titre: "SSIAP et sécurité incendie : comprendre les niveaux et préparer ses bases",
-    description:
-      "Guide des niveaux SSIAP, connaissances attendues et préparation aux bases de la sécurité incendie en ERP.",
-    date: "2026-03-28",
-    duree: "8 min",
-    categorie: "Guide",
-  },
 ];
 
 export default function BlogPage() {

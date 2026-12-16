@@ -248,8 +248,8 @@ export default function ArticleObligationsIncendiePage() {
         <section>
           <h2 className="text-2xl font-bold text-slate-900">Articles liés</h2>
           <div className="mt-4 flex flex-wrap gap-3">
-            <Link href="/blog/formation-ssiap-securite-incendie" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
-              SSIAP et sécurité incendie →
+            <Link href="/blog/comment-choisir-son-habilitation-electrique" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
+              Comment choisir son habilitation électrique →
             </Link>
             <Link href="/blog/duree-validite-habilitation-electrique" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-600 hover:border-red-200 hover:text-red-700 transition-colors">
               Durée de validité habilitation →

@@ -64,6 +64,7 @@ const nextConfig: NextConfig = {
       },
       { source: "/formation-bs-be-manoeuvre", destination: "/formation-habilitation-electrique", permanent: true },
       { source: "/formation-b1-b2-br-bc", destination: "/formation-habilitation-electrique", permanent: true },
+      { source: "/blog/formation-ssiap-securite-incendie", destination: "/blog", permanent: true },
       {
         source: "/blog/formation-sst-entreprise-obligations",
         destination: "/blog",
