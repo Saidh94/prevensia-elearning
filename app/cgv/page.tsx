@@ -42,7 +42,9 @@ export default function CgvPage() {
         </p>
         <p>
           Pour les formations e-learning, l&apos;accès à la plateforme est ouvert dans les 24h suivant
-          la confirmation de paiement.
+          la confirmation de paiement. Pour la formation H0B0 / H0V, le compte apprenant reste ouvert
+          30 jours pour réaliser le parcours et passer le quiz de validation, puis il est bloqué.
+          L&apos;entretien de validation avec un formateur est ensuite planifié sur rendez-vous.
         </p>
       </section>
 

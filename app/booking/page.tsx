@@ -412,7 +412,9 @@ export default async function BookingPage() {
     );
   });
 
-  const bookingEligibleEnrollments = activeEnrollments.filter((enrollment) => {
+  // L'entretien se réserve après le quiz, y compris une fois la fenêtre d'accès
+  // e-learning de 30 jours terminée (compte bloqué) : on part de toutes les inscriptions.
+  const bookingEligibleEnrollments = enrollments.filter((enrollment) => {
     const status = normalizeStatus(enrollment.status);
 
     return (
@@ -422,7 +424,7 @@ export default async function BookingPage() {
     );
   });
 
-  if (activeEnrollments.length === 0) {
+  if (activeEnrollments.length === 0 && bookingEligibleEnrollments.length === 0) {
     return (
       <main className="min-h-screen bg-slate-50 px-4 py-10">
         <div className="mx-auto max-w-3xl rounded-[2rem] border border-amber-200 bg-white p-8 shadow-sm">

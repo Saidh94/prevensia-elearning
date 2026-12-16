@@ -81,6 +81,18 @@ export async function POST(
     );
   }
 
+  // 1bis. L'entretien ne peut être réservé qu'après le quiz (réussi)
+  const normalizedStatus = String(enrollment.status ?? "")
+    .trim()
+    .toLowerCase()
+    .replace(/[\s-]+/g, "_");
+  if (!["pending_interview", "quiz_passed", "completed"].includes(normalizedStatus)) {
+    return NextResponse.json(
+      { error: "Le quiz de validation doit être réussi avant de réserver l'entretien." },
+      { status: 403 }
+    );
+  }
+
   // 2. Vérifier que le créneau existe et n'est pas plein
   const { data: slot, error: slotError } = await supabase
     .from("interview_slots")
