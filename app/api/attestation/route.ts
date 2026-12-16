@@ -641,8 +641,15 @@ export async function POST(request: Request) {
       : await generateAttestationPdf(pdfInput);
 
     // ── Envoi email attestation (apprenant + copie admin) ───────────────────
-    // Seulement pour une vraie attestation (pas preview admin), best-effort.
-    if (resend && enrollment.id !== "admin-preview") {
+    // Seulement pour une vraie attestation (pas preview admin), best-effort,
+    // et uniquement quand c'est l'apprenant lui-même qui la télécharge :
+    // un téléchargement par un admin ou un employeur ne doit jamais envoyer
+    // d'e-mail à l'apprenant (évite les envois en double lors de contrôles).
+    if (
+      resend &&
+      enrollment.id !== "admin-preview" &&
+      enrollment.user_id === user.id
+    ) {
       const learnerEmail = normalizeText(learnerProfile?.email) || user.email || "";
       const learnerFullName =
         [normalizeText(learnerProfile?.first_name), normalizeText(learnerProfile?.last_name)]
