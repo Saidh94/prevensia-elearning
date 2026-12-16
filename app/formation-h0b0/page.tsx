@@ -2,6 +2,7 @@ import Link from "next/link";
 import CourseJsonLd from "@/components/seo/CourseJsonLd";
 import FaqJsonLd from "@/components/seo/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { InfosPratiques } from "@/components/site/InfosPratiques";
 
 export const metadata = {
   title: "Formation Habilitation Électrique H0B0 / H0V — E-learning",
@@ -189,6 +190,8 @@ export default function FormationH0B0Page() {
           </div>
         </div>
       </section>
+
+      <InfosPratiques accent={"text-red-700"} public={"Salariés non-électriciens amenés à travailler à proximité d'installations électriques : caristes, agents de nettoyage, peintres, maçons, agents logistiques, techniciens de maintenance mécanique, personnel de production."} prerequis={"Aucun prérequis de diplôme. Comprendre le français écrit et oral ; disposer d'un ordinateur, d'une tablette ou d'un smartphone avec connexion internet et d'une adresse email."} objectifs={["Identifier les risques liés à l'électricité dans son environnement de travail", "Comprendre les prescriptions de sécurité applicables aux opérations d'ordre non électrique (NF C 18-510)", "Adopter les bons comportements pour prévenir l'accident d'origine électrique et la conduite à tenir en cas d'incident"]} duree={"Environ 7 h : parcours e-learning (19 chapitres) + entretien individuel de validation de 30 min avec un formateur."} modalites={"100 % à distance : e-learning en autonomie, à son rythme, puis entretien individuel en visioconférence. Un format intra-entreprise est disponible sur devis."} delaiAcces={"Accès au parcours e-learning immédiat après inscription et paiement. L'entretien est planifié avec le formateur à la fin du parcours, selon les disponibilités de l'apprenant."} evaluation={"Quiz de validation en ligne à l'issue du parcours, puis entretien individuel de 30 min avec un formateur."} sanction={"Attestation de formation remise à l'apprenant et à l'employeur. L'habilitation (H0B0 / H0V) est délivrée uniquement par l'employeur."} tarif={"190 € HT par apprenant (inter-entreprise). Intra-entreprise dès 890 € HT. Financement OPCO possible."} />
 
       {/* Tarifs rapides */}
       <section className="bg-white border-b border-slate-200">

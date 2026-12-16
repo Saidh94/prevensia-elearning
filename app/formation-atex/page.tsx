@@ -2,6 +2,7 @@ import Link from "next/link";
 import CourseJsonLd from "@/components/seo/CourseJsonLd";
 import FaqJsonLd from "@/components/seo/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { InfosPratiques } from "@/components/site/InfosPratiques";
 
 export const metadata = {
   title: "Formation ATEX — Atmosphères Explosives E-learning",
@@ -196,7 +197,7 @@ export default function FormationAtexPage() {
           <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-300">
             <span>✓ Conforme directive 99/92/CE</span>
             <span>✓ Accès e-learning immédiat</span>
-            <span>✓ 2 heures de formation</span>
+            <span>✓ E-learning 3 à 4 h (niveau 0)</span>
             <span>✓ Attestation incluse</span>
             <span>✓ Vidéo officielle INRS</span>
           </div>
@@ -207,6 +208,8 @@ export default function FormationAtexPage() {
           </div>
         </div>
       </section>
+
+      <InfosPratiques accent={"text-amber-700"} public={"Personnel exposé ou amené à circuler en zone ATEX (opérateurs, techniciens de maintenance, sous-traitants, personnel administratif ou visiteurs de sites concernés). Niveau 0 : sensibilisation. Niveau 1 : intervenants. Niveau 2 : encadrants / chargés de travaux."} prerequis={"Niveau 0 : aucun prérequis. Niveaux 1 et 2 : exercer ou être amené à exercer en zone ATEX ; niveau 2 : fonction d'encadrement ou de chargé de travaux. Comprendre le français ; disposer d'un ordinateur ou d'une tablette avec connexion internet."} objectifs={["Comprendre le phénomène d'explosion et les conditions de formation d'une atmosphère explosive", "Identifier les zones ATEX (gaz : 0, 1, 2 · poussières : 20, 21, 22) et le rôle du DRPCE", "Connaître les règles de comportement en zone ATEX, le marquage des équipements Ex et les EPI adaptés"]} duree={"Niveau 0 : e-learning de 3 à 4 h + entretien de 30 min. Niveau 1 : e-learning + classe virtuelle de 4 h. Niveau 2 : e-learning de 7 h + journée présentielle de 7 h."} modalites={"E-learning en autonomie (12 chapitres, vidéo INRS), complété selon le niveau par un entretien, une classe virtuelle ou une journée en présentiel."} delaiAcces={"Accès e-learning immédiat après inscription et paiement. Entretien, classe virtuelle ou session présentielle planifiés avec le formateur (dates sur demande)."} evaluation={"Quiz de validation de 20 questions (score minimum requis) et entretien de validation avec le formateur selon le niveau."} sanction={"Attestation de formation nominative (niveau 0) ou avis de formation ATEX transmis à l'employeur (niveaux 1 et 2)."} tarif={"Niveau 0 : 129 € HT · Niveau 1 : 490 € HT · Niveau 2 : à partir de 990 € HT (sur devis). Financement OPCO possible."} />
 
       {/* Tarifs rapides */}
       <section className="bg-white border-b border-slate-200">

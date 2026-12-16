@@ -2,6 +2,7 @@ import Link from "next/link";
 import CourseJsonLd from "@/components/seo/CourseJsonLd";
 import FaqJsonLd from "@/components/seo/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { InfosPratiques } from "@/components/site/InfosPratiques";
 
 export const metadata = {
   alternates: { canonical: "https://prevensia-formation.fr/formation-sprinkler" },
@@ -165,6 +166,8 @@ export default function FormationSprinkler() {
           </div>
         </div>
       </section>
+
+      <InfosPratiques accent={"text-cyan-700"} public={"Exploitants de bâtiments, responsables techniques, agents de maintenance, responsables sécurité et personnel gérant un site équipé d'une installation sprinkler (entrepôt, site industriel, ERP, centre commercial)."} prerequis={"Aucun prérequis réglementaire. Une bonne connaissance du site équipé est un atout."} objectifs={["Identifier les organes clés d'une installation sprinkler et comprendre son fonctionnement", "Comprendre les alarmes, suivre les essais et réagir en cas d'anomalie ou d'indisponibilité", "Exploiter l'installation sans dégrader la protection (EN 12845, APSAD R1, NFPA 13)"]} duree={"1 jour (7 h) ou 2 jours renforcé (14 h) avec visite d'une installation. Module e-learning inclus."} modalites={"Présentiel intra-entreprise sur votre site (Île-de-France ; hors IDF sur devis), minimum 3 participants."} delaiAcces={"Date fixée avec vous après acceptation du devis. Devis sous 48 h."} evaluation={"Évaluation des acquis par le formateur en fin de formation (questions et mises en situation sur l'installation)."} sanction={"Attestation de formation individuelle."} tarif={"1 jour : 590 € HT / pers. (490 € dès 4 participants) · 2 jours : 1 190 € HT / pers. (990 € dès 4 participants). Intra IDF : 2 200 € HT / jour. Financement OPCO possible."} />
 
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

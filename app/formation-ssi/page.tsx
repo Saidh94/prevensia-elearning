@@ -2,6 +2,7 @@ import Link from "next/link";
 import CourseJsonLd from "@/components/seo/CourseJsonLd";
 import FaqJsonLd from "@/components/seo/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { InfosPratiques } from "@/components/site/InfosPratiques";
 import {
   getUpcomingSessions,
   formatSessionDate,
@@ -139,6 +140,8 @@ export default function FormationSSI() {
           </div>
         </div>
       </section>
+
+      <InfosPratiques accent={"text-blue-700"} public={"Exploitants de bâtiments, responsables techniques, agents de maintenance, responsables sécurité et personnel amené à surveiller ou utiliser un SSI (ERP, IGH, sites industriels ou logistiques)."} prerequis={"Aucun prérequis réglementaire. Une bonne connaissance du bâtiment exploité est un atout."} objectifs={["Comprendre le rôle d'un SSI et distinguer SDI, CMSI, UGA et DAS", "Savoir lire les signaux de la centrale et adopter les bons réflexes face à une alarme, un dérangement ou un défaut", "Connaître le cadre réglementaire (ERP, IGH, Code du travail, normes NF S 61)"]} duree={"Demi-journée (3 h, 9h–12h) ou journée complète (9h–17h, pause incluse). Module e-learning inclus."} modalites={"Présentiel inter-entreprises à Noisy-le-Grand (93), de 4 à 10 participants, ou intra-entreprise sur devis (Île-de-France ; hors IDF sur devis)."} delaiAcces={"Inscription selon les dates de session publiées sur cette page. La session est confirmée à partir de 4 participants."} evaluation={"Demi-journée : exercices de mise en situation. Journée complète : questionnaire de validation et exercice pratique noté."} sanction={"Attestation de formation individuelle."} tarif={"Demi-journée : 290 € HT / pers. (240 € dès 7 inscrits) · Journée : 490 € HT / pers. (420 € dès 7 inscrits). Financement OPCO possible."} />
 
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
