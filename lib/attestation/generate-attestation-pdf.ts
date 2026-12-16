@@ -26,6 +26,8 @@ export type AttestationPdfInput = {
   learnerEmail?: string;
   /** Nom du formateur PREVENSIA ayant animé la session */
   formateur?: string;
+  /** Durée indicative affichée sur l'attestation (sinon valeur par défaut du module) */
+  durationHint?: string;
 };
 
 type CellOptions = {
