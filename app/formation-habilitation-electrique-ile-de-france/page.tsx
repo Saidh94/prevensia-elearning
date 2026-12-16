@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Île-de-France — Présentiel & Intra | PREVENSIA",
   description:
-    "Formation habilitation électrique en Île-de-France : présentiel, intra-entreprise et e-learning. Organisme de formation basé en Île-de-France. H0B0 / H0V. Devis rapide.",
+    "Formation habilitation électrique en Île-de-France : présentiel, intra-entreprise et e-learning. Organisme de formation basé à Paris. H0B0 / H0V. Devis rapide.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-ile-de-france",
   },
@@ -86,7 +86,7 @@ export default function FormationHabilitationIleDeFrancePage() {
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
-            Organisme de formation basé à Noisy-le-Grand (93), PREVENSIA FORMATION
+            Organisme de formation basé à Paris, PREVENSIA FORMATION
             accompagne les entreprises d&apos;Île-de-France dans leurs obligations réglementaires
             en habilitation électrique. Présentiel sur site, visio ou e-learning selon votre organisation.
           </p>

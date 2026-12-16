@@ -193,7 +193,7 @@ Réponds en JSON :
     const titreArticle = `Veille réglementaire — ${analyse.sujet}`;
     const slug = generateSlug(titreArticle) + "-" + Date.now().toString(36);
 
-    const articlePrompt = `Tu es rédacteur expert pour PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand, exploitation SSI, sprinkler, ATEX et habilitation électrique H0B0).
+    const articlePrompt = `Tu es rédacteur expert pour PREVENSIA FORMATION (organisme de formation, Paris, exploitation SSI, sprinkler, ATEX et habilitation électrique H0B0).
 
 Rédige un article de blog de veille réglementaire de 600-800 mots en Markdown sur :
 Sujet : "${analyse.sujet}"

@@ -94,7 +94,7 @@ export async function GET(req: Request) {
     }
 
     // Générer l'article avec Claude Sonnet
-    const prompt = `Tu es expert SEO et rédacteur pour PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand — Île-de-France, spécialisé sécurité professionnelle).
+    const prompt = `Tu es expert SEO et rédacteur pour PREVENSIA FORMATION (organisme de formation, Paris — Île-de-France, spécialisé sécurité professionnelle).
 
 Rédige un article de blog SEO de 800-1000 mots sur ce sujet :
 Titre : "${theme.title}"

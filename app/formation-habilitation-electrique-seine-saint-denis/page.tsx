@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Seine-Saint-Denis (93)",
   description:
-    "Formation habilitation électrique en Seine-Saint-Denis (93). Organisme de formation basé en Île-de-France. H0B0 / H0V. Intra sur site. Devis 48h.",
+    "Formation habilitation électrique en Seine-Saint-Denis (93). Organisme basé à Paris. H0B0 / H0V. Intra sur site. Devis 48h.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-seine-saint-denis",
   },

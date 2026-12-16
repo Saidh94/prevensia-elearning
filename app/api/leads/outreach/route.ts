@@ -48,7 +48,7 @@ export async function POST(req: Request) {
   const formation = lead.formation_interest ?? "une formation sécurité incendie";
   const societe = lead.company ?? "";
 
-  const prompt = `Tu es Said Hachiba, directeur de PREVENSIA FORMATION (organisme de formation, Noisy-le-Grand, Île-de-France).
+  const prompt = `Tu es Said Hachiba, directeur de PREVENSIA FORMATION (organisme de formation, Paris, Île-de-France).
 Tu rédiges un email commercial de premier contact, naturel et humain, pour qualifier un prospect.
 
 Informations du prospect :

@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/seo/FaqJsonLd";
 export const metadata = {
   title: "Formation Habilitation Électrique Paris (75) — Intra & Inter",
   description:
-    "Formation habilitation électrique à Paris (75) et en petite couronne. Organisme de formation basé en Île-de-France. H0B0 / H0V. Intra-entreprise sur site. Devis 48h.",
+    "Formation habilitation électrique à Paris (75) et en petite couronne. Organisme basé à Paris. H0B0 / H0V. Intra-entreprise sur site. Devis 48h.",
   alternates: {
     canonical: "https://prevensia-formation.fr/formation-habilitation-electrique-paris",
   },

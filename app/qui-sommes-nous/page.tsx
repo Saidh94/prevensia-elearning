@@ -4,18 +4,18 @@ import { COMPANY } from "@/lib/company";
 import { QualiopiMark } from "@/components/site/QualiopiMark";
 
 export const metadata = {
-  title: "Qui sommes-nous — PREVENSIA FORMATION, organisme de formation | Île-de-France",
+  title: "Qui sommes-nous — PREVENSIA FORMATION, organisme de formation | Paris",
   description:
-    "PREVENSIA FORMATION est un organisme de formation basé à Noisy-le-Grand (93). Habilitation électrique H0B0/H0V, SSI, sprinkler, ATEX, Coordination SSI.",
+    "PREVENSIA FORMATION est un organisme de formation basé à Paris (75). Habilitation électrique H0B0/H0V, SSI, sprinkler, ATEX, Coordination SSI.",
   alternates: {
     canonical: "https://prevensia-formation.fr/qui-sommes-nous",
   },
   keywords: [
     "PREVENSIA FORMATION",
-    "organisme formation Île-de-France",
+    "organisme formation Paris",
     "PREVENSIA Groupe SAS",
     "formation habilitation électrique H0B0 Île-de-France",
-    "formation SSI exploitation Île-de-France",
+    "formation SSI exploitation Paris",
     "formation ATEX directive 99/92",
   ],
 };
@@ -87,7 +87,7 @@ export default function QuiSommesNousPage() {
           </nav>
 
           <p className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.2em] text-red-100">
-            Organisme de formation · Noisy-le-Grand (93)
+            Organisme de formation · Paris (75)
           </p>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
@@ -96,7 +96,7 @@ export default function QuiSommesNousPage() {
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
             Organisme de formation spécialisé en prévention des risques professionnels,
-            basé à Noisy-le-Grand (démarche Qualiopi engagée), marque du PREVENSIA Groupe SAS. Nous accompagnons
+            basé à Paris (démarche Qualiopi engagée), marque du PREVENSIA Groupe SAS. Nous accompagnons
             les entreprises et leurs équipes dans leurs obligations réglementaires
             en habilitation électrique H0B0/H0V, SSI, sprinkler, ATEX et Coordination SSI.
           </p>
@@ -116,7 +116,7 @@ export default function QuiSommesNousPage() {
               <p className="mt-5 text-lg leading-8 text-slate-600">
                 PREVENSIA FORMATION est une marque du <strong>PREVENSIA Groupe SAS</strong>,
                 organisme de formation professionnel (démarche Qualiopi — Actions de formation) pour les actions
-                de formation. Basés à Noisy-le-Grand, nous intervenons principalement en Île-de-France, avec
+                de formation. Basés à Paris, nous intervenons principalement en Île-de-France, avec
                 des déplacements sur toute la France pour les formations intra-entreprise.
               </p>
               <p className="mt-4 text-lg leading-8 text-slate-600">
