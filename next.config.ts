@@ -62,6 +62,17 @@ const nextConfig: NextConfig = {
         destination: "/formation-ssi",
         permanent: true,
       },
+      // Module e-learning « sécurité incendie » retiré du catalogue
+      {
+        source: "/modules/incendie/:path*",
+        destination: "/elearning",
+        permanent: false,
+      },
+      {
+        source: "/modules/securite-incendie/:path*",
+        destination: "/elearning",
+        permanent: false,
+      },
       { source: "/formation-bs-be-manoeuvre", destination: "/formation-habilitation-electrique", permanent: true },
       { source: "/formation-b1-b2-br-bc", destination: "/formation-habilitation-electrique", permanent: true },
       { source: "/blog/formation-ssiap-securite-incendie", destination: "/blog", permanent: true },
